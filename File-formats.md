@@ -1,6 +1,6 @@
 ## File formats
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-04.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/format-dropdown-04.gif">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
@@ -65,7 +65,7 @@ In the terminal, you should be able to install it with
 
 The default settings for the command line to be called should already be visible in the Config dialogue: 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/pdf2svg-linux-01.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/pdf2svg-linux-01.png">
 
 As command in the first edit field you simply need `pdf2svg`. The checkbox for `"*.svg*"` needs to be activated. Leave the second edit field empty.
 
@@ -87,7 +87,7 @@ In the first edit field, specify the complete path to the executable file, wrapp
 `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
 The checkbox should not be activated, the second edit field must be empty.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/pdf2svg-windows-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/pdf2svg-windows-02.gif">
 
 As above, OLy inserts the PDF file name including its path.  
 In my case ("Klaus" is my user name) the resulting command line is:  

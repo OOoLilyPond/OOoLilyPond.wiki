@@ -7,7 +7,7 @@ The white editor pane at the top offers a simple text editor.
 When editing an existing snippet, you will find its current LilyPond code here.  
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#template) you've chosen. 
 
-![editor-top-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-top-01.png)
+![editor-top-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-top-01.png)
 
 ### Default Code
 This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code.  
@@ -23,7 +23,7 @@ re-imports the contents of the same file back into OLy's editor.
 
 ------
 
-![editor-right-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-right-02.gif)
+![editor-right-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-right-02.gif)
 
 ### Template
 This dropdown box lets you choose a template on which your snippet will be based. 
@@ -77,7 +77,7 @@ In your office document, you should now see the musical snippet you've just crea
 ------
 
 
-![editor-left-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-left-02.gif)
+![editor-left-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-left-02.gif)
 
 ## "Anchor" and "Wrap" options
 (only for Writer documents)
@@ -108,6 +108,6 @@ The blinking cursor will be placed at the location where LilyPond has found an e
 
 Use the left / right arrow buttons here to switch to the previous / next error.
 
-![editor-error-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-error-01.png)
+![editor-error-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-error-01.png)
 
 

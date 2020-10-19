@@ -28,7 +28,7 @@ inside your LilyPond program folder (typically `C:\Program Files (x86)\LilyPond`
 
 In either case, you now have twelve files matching the pattern `texgyre*.otf`. Those files now **have to be *installed*** by you. Usually, right-clicking on a `*.otf` file should bring up a context menu that contains an appropriate command, whether on Windows, Linux or Mac.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/fonts-installation-02.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/fonts-installation-02.png">
 
 After that font installation procedure, **you are now ready** to use the **svg [-dcrop]** file format. 
 

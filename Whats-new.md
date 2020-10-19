@@ -21,14 +21,14 @@ Here is a summary of all new features that come with OLy 1.0.0:
 
 ## Two more "custom" input fields
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/custom-field-02.gif">
 
 In addition to the _Custom 1_ and _Custom 2_ input fields, there is a new  _Custom 3_ and _Custom 4_ input field. 
 
 ## Insert as separate images (system-by-system)
 If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/single-vs-separate-01.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/single-vs-separate-01.png">
 
 However, there are some requirements:
 
@@ -38,7 +38,7 @@ However, there are some requirements:
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
 * File format must be ["pdf to svg"](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/separate-images-checkbox-02.gif">
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images. In the Config dialogue, you can specify a default setting which will be applied to new snippets. (Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
@@ -46,23 +46,23 @@ The contents of the Editor fields (code, staff size, line width etc.) are stored
 
 When splitting a score into separate images, LilyPond cannot adjust spacing between them. For better looking results, it can be helpful to use a paragraph style in LibreOffice that adds a small amount of space below the paragraph.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/spacing-below-01.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/spacing-below-01.png">
 
 * To edit such a multi-image snippet, just select *one* of its images and launch OLy, perform your changes and click the LilyPond button as usual. 
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/erase-siblings-04.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/erase-siblings-04.gif">
 
 In case you only need a subset of the images belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/from-to-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/from-to-02.gif">
 
 To quickly find out the image number of an existing image, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window. If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/title-bar-03.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/title-bar-03.png">
 
 How can OLy recognize which images belong to the same snippet?
 Multi-image objects have a timestamp (date and time) indicating when the Ly file was compiled. Images with the same timestamp are assumed to belong to the same object. 
@@ -85,19 +85,19 @@ However, the *"insert as separate images (system-by-system)"* option cannot be u
 ## Include template in OLy object
 It's now possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/include-template-checkbox-02.gif">
 
 If you send your document to someone else, now you don't have to worry about missing templates.
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-included-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/template-included-02.gif">
 
 Below the "Template" field, OLy will now indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object. There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-subfolder-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/template-subfolder-02.gif">
 
 When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
 
@@ -110,12 +110,12 @@ You can now directly type in a template's name. This also works with templates i
 
 ## Batch button (only in Writer)
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-button-01.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/batch-button-01.png">
 
 Besides the "OLy" button, there is a new "Batch" button. 
 It opens a dialogue that lets you specify search-and-replace expressions. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-left-03.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/batch-left-03.png">
 
 This "Batch" function will not care about which objects are selected in Writer. Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
 
@@ -123,14 +123,14 @@ This "Batch" function will not care about which objects are selected in Writer. 
 * OLy reads the object and checks if it matches your search criteria (to have all objects processed, choose "no condition"). You can specify in what field (Code, Line Width, Staff Size, ...) you want to search for a certain expression. Hint: In the _Code_ field, it's also possible to search for comments, e.g. `% first movement` or `% use smaller staff size` etc.
 * If your criteria are fulfilled, you will be asked if the object is to be processed (apart from "yes" or "no", you can also abort batch processing or choose to continue without further query).
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/ask-dialog-01.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/ask-dialog-01.png">
 
 * The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
 During batch compilation, ["anchor" and "wrap" settings](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-04.png">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/batch-right-04.png">
 
 If you activate the "Create backup" option, OLy will save a copy of your text document first. This option only is available if the document has already been saved and thus already has a file name. 
 
@@ -157,20 +157,20 @@ The Batch button is only available in Writer documents. (Batch processing requir
 
 ## Customizing captions for input fields
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-unlabeled-04.gif"> 
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/custom-fields-unlabeled-04.gif"> 
 
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code: 
 
 `% %{OOoLilyPondCustom1Label%}Transpose:%{OOoLilyPondEnd%}`
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-fields-labeled-03.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/custom-fields-labeled-03.gif">
 
 * The comment sign `%` at the beginning of the line is necessary because otherwise the `Transpose:` string would be "visible" to LilyPond and certainly cause a compilation error. 
 * `OOoLilyPond` tags cannot be nested, so the above `OOoLilyPond...Label` command cannot be used inside another tag pair, e.g. the `OOoLilyPondCode` section.
 
 ## Input fields auto-change to checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-field-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/custom-field-02.gif">
 
 The six input fields _Line Width_, _Staff Size_, _Custom 1_ , _Custom 2_ , _Custom 3_ and _Custom 4_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like
 
@@ -178,13 +178,13 @@ The six input fields _Line Width_, _Staff Size_, _Custom 1_ , _Custom 2_ , _Cust
 
 which can now be treated like this:
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/custom-checkbox-04.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/custom-checkbox-04.gif">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
 ## "Option" checkboxes
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-unlabeled-03.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/options-unlabeled-03.gif">
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
 Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
@@ -221,7 +221,7 @@ The captions for option checkboxes can be customized as described above:
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/options-labeled-05.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/options-labeled-05.gif">
 
 A similar mechanism is used for providing a default value in the template:
 

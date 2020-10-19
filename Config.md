@@ -2,14 +2,14 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
-![config-default-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-04.gif)
+![config-default-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-default-04.gif)
 
 ## Default values for Writer / for Impress and Draw
 
 Here you can set the default values for OLy.  
 There are independent settings for Writer and for Impress/Draw.
 
-![config-default-values-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-default-values-03.gif)
+![config-default-values-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-default-values-03.gif)
 
 ### Template
 Choose the template that will be pre-selected when creating a new OLy object. 
@@ -36,14 +36,14 @@ choose if this option in the OLy editor will be turned on or off by default.
 
 This setting is used for Writer *and* for Impress/Draw documents.
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/include-template-checkbox-02.gif">
 
 OLy can save the content of the current template file inside an OLy object. This feature is described here:  
 [Understanding templates - Include template in OLy object](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object)
 
 ## Appearance
 
-![config-appearance-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-appearance-01.png)
+![config-appearance-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-appearance-01.png)
 
 ### Language file
 
@@ -62,7 +62,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-paths-02.gif)
+![config-paths-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-paths-02.gif)
 
 ### Include statement(s)
 
@@ -147,14 +147,14 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-02.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/format-dropdown-02.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 There is a dedicated page for this subject: [File formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats).
 
 ## Buttons
 
-![config-buttons-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-buttons-01.png)
+![config-buttons-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-buttons-01.png)
 
 ### Restore Templates
 restores the original templates delivered with OLy.  
