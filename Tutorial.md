@@ -6,7 +6,7 @@ This page will guide you through your first steps with OLy.
 
 Here we go: Create a new Writer document and click the OLy button. 
 
-![OLy button](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-button-01.png)
+![OLy button](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/oly-button-01.png)
 
 At the very first launch you will get two message boxes telling you that some folders ("language" and "templates") have been created.  
 Just click "OK" to close the message boxes. Next time they won't show up again.
@@ -15,13 +15,13 @@ Also don't worry if one message box says that LilyPond could not be executed. Ag
 
 Now you should see the OOoLilyPond Editor window.
 
-![Editor two-buttons](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-two-buttons-02.gif)
+![Editor two-buttons](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-two-buttons-02.gif)
 
 First, let's open the configuration dialog by clicking the "Config" button at the bottom.
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/config-basic-04.gif)
+![Config basic](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/config-basic-04.gif)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, you need to specify the executable file for LilyPond. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
 
@@ -48,7 +48,7 @@ After a few seconds, the editor window should disappear, and a newly created ima
 
 If you want to modify an existing OLy object, click on it to select it in Writer. Then, hit the "OLy" button.
 
-![editor object](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/editor-object-02.gif)
+![editor object](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/editor-object-02.gif)
 
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
 
@@ -64,8 +64,8 @@ The concept of templates is to show you only relevant parts of a LilyPond file w
 
 Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
-<a href="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/oly-template-05.svg">
+<a href="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/oly-template-05.svg">
 
 In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom2</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
 (Those tags themselves are ignored by LilyPond because they are comments.)
@@ -76,7 +76,7 @@ All remaining parts of the template stay "invisible" to the user and cannot be c
 
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
-<img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-dropdown-03.gif">
+<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/template-dropdown-03.gif">
 
 Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/ooolilypond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats).)
 
