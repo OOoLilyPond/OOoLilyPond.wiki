@@ -17,7 +17,7 @@ and then choosing the downloaded extension file (.oxt).
 
 Your toolbars in Writer, Impress and Draw should now have a new "OLy" button which launches the extension.
 
-**You can find a detailed documentation [here in the wiki](https://github.com/openlilylib/LO-ly/wiki/Installation#installation).**
+**You can find a detailed documentation [here in the wiki](https://github.com/ooolilypond/OOoLilyPond/wiki/Installation#installation).**
 
 ## Usage
 
@@ -45,11 +45,11 @@ Any content (LilyPond code, templates, OLy configuration files) created with/for
 [LibreOffice]: http://libreoffice.org/
 [OpenOffice]: http://www.openoffice.org/
 [LilyPond]: http://lilypond.org
-[download]: https://github.com/openlilylib/LO-ly/wiki/Downloads#downloads
+[download]: https://github.com/ooolilypond/OOoLilyPond/wiki/Downloads#downloads
 [introduction]: http://lilypond.org/introduction.html
 [Introduction into OOoLilyPond]: http://lilypondblog.org/2017/04/ooolilypond-creating-musical-snippets-in-libreoffice-documents/
 [Scores of Beauty]: http://lilypondblog.org/
-[Issue 22]: https://github.com/openlilylib/LO-ly/issues/22#issuecomment-462500338
+[Issue 22]: https://github.com/ooolilypond/OOoLilyPond/issues/22#issuecomment-462500338
 
 ### Contributors
 

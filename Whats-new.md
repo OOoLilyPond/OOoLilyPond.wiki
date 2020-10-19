@@ -11,7 +11,7 @@ If you don't use the new features, everything will behave just as before - excep
 Any content (LilyPond code, templates, OLy configuration files) created with/for older OLy versions (OLy 0.3.x, OLy 0.4.x, OLy 0.5.x) will work with OLy 1.0.x, but not necessarily vice versa.
 
 A word on forward compatibility: 
-Versions 0.4.x and 0.5.x will simply ignore anything related to new features. However, there could be an [issue with the new "Option" tags](https://github.com/openlilylib/LO-ly/wiki/Whats-new#forward).
+Versions 0.4.x and 0.5.x will simply ignore anything related to new features. However, there could be an [issue with the new "Option" tags](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#forward).
 
 OLy 0.3.x is a really prehistoric version. There should be no reason not to update.
 
@@ -36,7 +36,7 @@ However, there are some requirements:
 * The snippet must include `lilypond-book-preamble.ly`. The preamble not only removes white borders but also produces separate image files. Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc. OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
 * The "Insert images" method should be set to "Direct (LibreOffice)". Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-02.gif">
 
@@ -75,7 +75,7 @@ Alternatively, if you want to create a new snippet based on an existing one, you
 
 ## New graphic file format: svg [-dcrop]
 
-OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/openlilylib/LO-ly/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts), but there is automatic cropping due to the `-dcrop` parameter. 
+OLy now offers an additional way to use the **svg** graphic file format together with the `-dcrop` parameter. As with the "normal" **svg** format, it [requires some additional fonts to be installed](https://github.com/ooolilypond/OOoLilyPond/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts), but there is automatic cropping due to the `-dcrop` parameter. 
 
 However, the *"insert as separate images (system-by-system)"* option cannot be used with both svg formats.
 
@@ -128,7 +128,7 @@ This "Batch" function will not care about which objects are selected in Writer. 
 * The changes you requested are now applied to the content of the search field. (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
-During batch compilation, ["anchor" and "wrap" settings](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
+During batch compilation, ["anchor" and "wrap" settings](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-04.png">
 
@@ -138,11 +138,11 @@ You will find this backup in the same folder with a timestamp added to the file 
 
 `Test_2020-03-07_15-55-02.odt`.
 
-You can choose to ["Keep size & crop settings"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
+You can choose to ["Keep size & crop settings"](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
 
-For ["Insert as separate images"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+For ["Insert as separate images"](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
 
-The following settings will be applied as specified in the OLy [config dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue):
+The following settings will be applied as specified in the OLy [config dialogue](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#configuration-dialogue):
 * default template (Writer)
 * default line width and staff size 
 * insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
@@ -193,7 +193,7 @@ Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPond
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
+Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/ooolilypond/OOoLilyPond/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {

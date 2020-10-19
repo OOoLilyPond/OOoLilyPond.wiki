@@ -78,16 +78,16 @@ Below the code view, there is a dropdown field that lets you choose which templa
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/template-dropdown-03.gif">
 
-Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#other-graphic-file-formats).)
+Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get. Just make sure you select templates *without* `SVG` in their name (they should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/ooolilypond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats).)
 
 Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code - as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.
 
-If you want to modify templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#understanding-templates).
+If you want to modify templates or create your own, here is a detailed explanation of OLy's template concept: [Understanding templates](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#understanding-templates).
 
 ## Language settings
 
-The language of the user interface can be changed by selecting a [language file](https://github.com/openlilylib/LO-ly/wiki/Config#language-file) in the Config dialog. 
+The language of the user interface can be changed by selecting a [language file](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#language-file) in the Config dialog. 
 
 At the moment, apart from English, there are translations into French, German and Spanish.
 
@@ -95,4 +95,4 @@ At the moment, apart from English, there are translations into French, German an
 
 Up to here you have learned everything you need to know to use OLy. Now you can start creating exercise sheets, class test etc.  :-)
 
-If you want to know what else OLy can offer you beyond that, you can continue reading here: [Advanced features](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#advanced-features).
+If you want to know what else OLy can offer you beyond that, you can continue reading here: [Advanced features](https://github.com/ooolilypond/OOoLilyPond/wiki/Advanced-features#advanced-features).

@@ -39,7 +39,7 @@ This setting is used for Writer *and* for Impress/Draw documents.
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/include-template-checkbox-02.gif">
 
 OLy can save the content of the current template file inside an OLy object. This feature is described here:  
-[Understanding templates - Include template in OLy object](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object)
+[Understanding templates - Include template in OLy object](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object)
 
 ## Appearance
 
@@ -50,10 +50,10 @@ OLy can save the content of the current template file inside an OLy object. This
 The language of the user interface can be changed by selecting a language file in the <em>Config</em> dialog.
 
 At the moment, English, French and German are available, and we have a partial translation into Spanish.  
-OLy will offer you all files that it can find in the [language file path](https://github.com/openlilylib/LO-ly/wiki/Config#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
+OLy will offer you all files that it can find in the [language file path](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
 
-In case you think that your native language is missing here, and you feel like contributing some work, you can translate one of [those files](https://github.com/openlilylib/LO-ly/tree/master/extension/Language) into your language. They contain some helpful comments (that don't need to be translated), so you will easily find your way.  
-If you are interested in doing such a work, you can [contact me](https://github.com/openlilylib/LO-ly/wiki#envelope) or open an [issue](https://github.com/openlilylib/LO-ly/issues) here on GitHub.
+In case you think that your native language is missing here, and you feel like contributing some work, you can translate one of [those files](https://github.com/ooolilypond/OOoLilyPond/tree/master/extension/Language) into your language. They contain some helpful comments (that don't need to be translated), so you will easily find your way.  
+If you are interested in doing such a work, you can [contact me](https://github.com/ooolilypond/OOoLilyPond/wiki#envelope) or open an [issue](https://github.com/ooolilypond/OOoLilyPond/issues) here on GitHub.
 
 ### Editor font name & size
 
@@ -87,11 +87,11 @@ In addition, OLy will first look for include files in the folder where your Libr
 
 ### Language file path
 
-The path where OLy looks for [language files](https://github.com/openlilylib/LO-ly/wiki/Config#language-file). Usually, there is no need to change the default setting. 
+The path where OLy looks for [language files](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#language-file). Usually, there is no need to change the default setting. 
 
 ### Template path
 
-The path where OLy looks for [templates](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates). Again, there is no need to change the default setting. 
+The path where OLy looks for [templates](https://github.com/ooolilypond/OOoLilyPond/wiki/Tutorial#templates). Again, there is no need to change the default setting. 
 
 Like include files, templates received from other users can be placed in the folder of the containing Office document. When opening an OLy object, here is the first place where OLy looks for a matching template. 
 
@@ -103,7 +103,7 @@ If you have old templates that might still be used by some existing documents bu
 
 ### Ext. Editor Executable
 
-Here you can specify the executable file of an [external text editor](https://github.com/openlilylib/LO-ly/wiki/Advanced-features#using-an-external-editor). With the "Select" button you can use a dialogue window from your OS to pick the right file. 
+Here you can specify the executable file of an [external text editor](https://github.com/ooolilypond/OOoLilyPond/wiki/Advanced-features#using-an-external-editor). With the "Select" button you can use a dialogue window from your OS to pick the right file. 
 
 For **Windows**, the complete path must be given.   
 For **Linux** and **Mac**, the name of the executable file without path should be sufficient. 
@@ -124,7 +124,7 @@ After successful compiling, `OOoLilyPondTemp.ly` and other files matching `OOoLi
 ### External PDF to SVG conversion command
 
 As of Version 0.5.11, OLy supports calling an external PDF-to-SVG conversion software. Its command line can be configured here.  
-A detailed explanation can be found in [File formats: PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) on this page. 
+A detailed explanation can be found in [File formats: PDF to SVG](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg) on this page. 
 
 ### LilyPond Executable
 
@@ -150,7 +150,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 ![format-dropdown-01](https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/format-dropdown-02.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
-There is a dedicated page for this subject: [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats).
+There is a dedicated page for this subject: [File formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats).
 
 ## Buttons
 

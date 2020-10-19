@@ -2,7 +2,7 @@
 
 This page is an explanation of the general difference between bitmap formats (`.png`) and vector formats (`.pdf`, `.svg`, `.eps`) in OLy.
 
-OLy allows you to choose between different [file formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). What reasons are there to switch from PNG files to another format? 
+OLy allows you to choose between different [file formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats). What reasons are there to switch from PNG files to another format? 
 
 PNG files are easy to handle, but being a bitmap format, they don't offer the best image quality:
 
@@ -29,15 +29,15 @@ To keep up with that high quality, one would have to further increase png resolu
 
 LilyPond can produce various vector file formats: Apart from <code>.pdf</code>, certainly its most important format, also <code>.ps</code>, <code>.eps</code> and <code>.svg</code> are available. However, LibreOffice cannot handle all of them:
 
-<code>.eps</code> images can only be used in OpenOffice, with the further limitation that they are not visible on screen and in pdf output (at least, for Windows [there's a workaround](https://github.com/openlilylib/LO-ly/wiki/Config#eps)). In LibreOffice, they cannot be used at all.
+<code>.eps</code> images can only be used in OpenOffice, with the further limitation that they are not visible on screen and in pdf output (at least, for Windows [there's a workaround](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#eps)). In LibreOffice, they cannot be used at all.
 Neither LibreOffice nor OpenOffice can import <code>.ps</code> files.
 
 ### Option 1: PDF to SVG
-OLy supports calling an external converter to transform LilyPond's <code>.pdf</code> output into an <code>.svg</code> file. The latter can be imported into LibreOffice and OpenOffice without further restrictions. If you don't mind installing such a third-party converter, this might be the preferred option. If you want to make use of it, choose "pdf to svg" as file format and continue reading here: [PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg). 
+OLy supports calling an external converter to transform LilyPond's <code>.pdf</code> output into an <code>.svg</code> file. The latter can be imported into LibreOffice and OpenOffice without further restrictions. If you don't mind installing such a third-party converter, this might be the preferred option. If you want to make use of it, choose "pdf to svg" as file format and continue reading here: [PDF to SVG](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg). 
 
 (<code>.pdf</code> images can be imported into LibreOffice, but currently (November 2019) they are hereby converted to bitmap previews - with the quality drawbacks explained above. That's why they should be converted to `.svg` files.)
 
 ### Option 2: SVG
 
-As another alternative, there are <code>.svg</code> files which are easily mastered by LibreOffice (not by OpenOffice). However, using this format with OLy requires two additional actions: Installing some fonts and using special templates. The SVG format is presented here: [SVG and SVG [dcrop]](https://github.com/openlilylib/LO-ly/wiki/File-formats#svg-and-svg--dcrop).
+As another alternative, there are <code>.svg</code> files which are easily mastered by LibreOffice (not by OpenOffice). However, using this format with OLy requires two additional actions: Installing some fonts and using special templates. The SVG format is presented here: [SVG and SVG [dcrop]](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop).
 

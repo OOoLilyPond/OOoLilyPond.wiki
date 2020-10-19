@@ -1,6 +1,6 @@
 # Advanced features
 
-OLy has some more features that go beyond the basic use you have learned in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#tutorial). 
+OLy has some more features that go beyond the basic use you have learned in the [tutorial](https://github.com/ooolilypond/OOoLilyPond/wiki/Tutorial#tutorial). 
 
 ## Using an external editor
 
@@ -11,7 +11,7 @@ The path to the template files can be found (and changed) in the configuration d
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
-If your snippets use [Include files](https://github.com/openlilylib/LO-ly/wiki/Config#include-statements), it can be helpful to turn on the "[Temporary file in document folder](https://github.com/openlilylib/LO-ly/wiki/Config#temporary-file-in-document-folder)" option. 
+If your snippets use [Include files](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#include-statements), it can be helpful to turn on the "[Temporary file in document folder](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#temporary-file-in-document-folder)" option. 
 
 Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
@@ -24,21 +24,21 @@ Back in OLy, hit the "Import from temp. file" button to load the updated file ba
 **A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em>, <em>Custom 2</em>, <em>Custom 3</em> and <em>Custom 4</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
 
 A very last word of caution: If you use a template that is modified or created by yourself, and you **share your Office document with other collaborators**, you have to share your template as well. 
-As an alternative, you can also [include your template in the document](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object).  
-Also, don't forget to share any [include files](https://github.com/openlilylib/LO-ly/wiki/Config#include-statements) used by your snippet.
+As an alternative, you can also [include your template in the document](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).  
+Also, don't forget to share any [include files](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#include-statements) used by your snippet.
 
 ## Other graphic file formats
 
-By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/openlilylib/LO-ly/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
+By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
 
 <a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329-300x254.gif" alt="OLy02 - png150" class="aligncenter size-medium wp-image-4732" width="300" height="254"></a>
 <a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526-300x241.gif" alt="OLy02 - svg" class="aligncenter size-medium wp-image-4735" width="300" height="241"></a>
 
 
 This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required.  
-See [File formats](https://github.com/openlilylib/LO-ly/wiki/File-formats#file-formats). 
+See [File formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats). 
 
-If you don't mind installing a small piece of additional software, **I would recommend to choose the [PDF to SVG](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) format**.
+If you don't mind installing a small piece of additional software, **I would recommend to choose the [PDF to SVG](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg) format**.
 
 ## Insert as separate images (system-by-system)
 
@@ -56,7 +56,7 @@ OLy inserts them and starts new paragraphs between them.
 * For this to work, the "Anchor" setting must be "as character".
 * The "Insert images" method should be set to "Direct (LibreOffice)".  
 Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/openlilylib/LO-ly/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/separate-images-checkbox-02.gif">
 
@@ -127,7 +127,7 @@ Hint: In the _Code_ field, it's also possible to search for comments, e.g.
 (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
-During batch compilation, ["anchor" and "wrap" settings](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
+During batch compilation, ["anchor" and "wrap" settings](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
 <img src="https://raw.githubusercontent.com/KlausBlum/OLy-resources/master/images/batch-right-04.png">
 
@@ -138,11 +138,11 @@ You will find this backup in the same folder with a timestamp added to the file 
 For example, if your document is named `Test.odt` and a backup is created on March 7th 2020 at 15:55:02, the latter will be named  
 `Test_2020-03-07_15-55-02.odt`.
 
-You can choose to ["Keep size & crop settings"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
+You can choose to ["Keep size & crop settings"](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
 
-For ["Insert as separate images"](https://github.com/openlilylib/LO-ly/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/openlilylib/LO-ly/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+For ["Insert as separate images"](https://github.com/ooolilypond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/ooolilypond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
 
-The following settings will be applied as specified in the OLy [config dialogue](https://github.com/openlilylib/LO-ly/wiki/Config#configuration-dialogue):
+The following settings will be applied as specified in the OLy [config dialogue](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#configuration-dialogue):
 
 * default template (Writer)
 * default line width and staff size 

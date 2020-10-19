@@ -1,10 +1,10 @@
 # Understanding templates
 
-Templates are `*.ly` files that are located in OLy's template folder. You can view (and change) its location in the Config dialogue: see [Template path](https://github.com/openlilylib/LO-ly/wiki/Config#template-path).
+Templates are `*.ly` files that are located in OLy's template folder. You can view (and change) its location in the Config dialogue: see [Template path](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#template-path).
 
 ## Input fields
 
-As explained in the [tutorial](https://github.com/openlilylib/LO-ly/wiki/Tutorial#templates), each input field (Code, Line width, Staff size, Custom1, Custom2, Custom3, Custom4) has a corresponding pair of **tags** in the template:
+As explained in the [tutorial](https://github.com/ooolilypond/OOoLilyPond/wiki/Tutorial#templates), each input field (Code, Line width, Staff size, Custom1, Custom2, Custom3, Custom4) has a corresponding pair of **tags** in the template:
 
 <pre class="lilypond">
 %{OOoLilyPond<b>Code</b>%}  ........  %{OOoLilyPond<b>End</b>%}
@@ -77,7 +77,7 @@ Be careful: Changing an existing template will affect **all** OLy objects that a
 
 OLy's Template editor window only has very limited capabilities. It will be much more comfortable to use a text editor of your choice. You can select all the text in the text field by pressing [Ctrl]-[A], copy it into the clipboard with [Ctrl]-[C] and paste it into your text editor - usually with [Ctrl]-[V]. After modifying, move it back to OLy's template editor window in the same way. 
 
-You can have direct access to your template files by opening the template folder in your File Manager / Explorer. All `*.ly` files from there will be listed in OLy's template dropdown box. If you don't know where your template folder is located on your computer, open the Config dialogue and see [Template path](https://github.com/openlilylib/LO-ly/wiki/Config#template-path).
+You can have direct access to your template files by opening the template folder in your File Manager / Explorer. All `*.ly` files from there will be listed in OLy's template dropdown box. If you don't know where your template folder is located on your computer, open the Config dialogue and see [Template path](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#template-path).
 
 ## How to use tags
 
@@ -146,7 +146,7 @@ Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPond
 
 You can use both those pairs of tags in a template, but none of them can be used multiple times. 
 
-Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/openlilylib/LO-ly/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
+Here is a (simplified) example from a [demo template](https://raw.githubusercontent.com/ooolilypond/OOoLilyPond/master/extension/templates/2.12/School%20Demo.ly). When *Option 3* is set to `True`, this is what will be passed to LilyPond:
 
 
 <pre id="document"><b>\layout {
