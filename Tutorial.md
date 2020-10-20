@@ -93,6 +93,6 @@ At the moment, apart from English, there are translations into French, German an
 
 ------
 
-Up to here you have learned everything you need to know to use OLy. Now you can start creating exercise sheets, class test etc.  :-)
+Up to here you have learned everything you need to know to use OLy. Now you can start creating exercise sheets, class tests etc.  :-)
 
 If you want to know what else OLy can offer you beyond that, you can continue reading here: [Advanced features](https://github.com/ooolilypond/OOoLilyPond/wiki/Advanced-features#advanced-features).
