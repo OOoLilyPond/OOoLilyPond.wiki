@@ -16,7 +16,7 @@ Therefore, OOoLilyPond now has a dedicated repository of its own.
 ### April 2020
 ## New major release 1.0.0
 
-Complete presentation of the new features:
+Complete presentation of the new features:  
 https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new
 
 ---
