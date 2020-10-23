@@ -1,5 +1,7 @@
 ### [**Home**](https://github.com/ooolilypond/OOoLilyPond/wiki#ooolilypond)   
 
+### [** +++News+++ **](https://github.com/ooolilypond/OOoLilyPond/wiki/News#-news-)
+
 ### [**Download**](https://github.com/ooolilypond/OOoLilyPond/wiki/Downloads#downloads)  
 
 ### [**Installation**](https://github.com/ooolilypond/OOoLilyPond/wiki/Installation#installation)  
