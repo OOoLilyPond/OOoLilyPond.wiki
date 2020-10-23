@@ -47,3 +47,5 @@
 [Bitmap vs. vector](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector)  
 
 ### [V 1.0 - What's new](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#v-100---whats-new)
+
+### [Troubleshooting](https://github.com/ooolilypond/OOoLilyPond/wiki/Troubleshooting#troubleshooting)
