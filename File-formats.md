@@ -1,5 +1,12 @@
 ## File formats
 
+>[PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg)  
+[PNG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#png)  
+[SVG (dcrop)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop)  
+[EPS](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#eps)
+
+
+
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-04.gif">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  

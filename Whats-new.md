@@ -1,5 +1,16 @@
 # V. 1.0.0 - What's new
 
+>[Compatibility](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#compatibility)  
+[Two more "custom" input fields](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#two-more-custom-input-fields)  
+[Insert as separate images](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#insert-as-separate-images-system-by-system)  
+[New graphic file format: svg [-dcrop]](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#new-graphic-file-format-svg--dcrop)  
+[Include template in OLy object](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#include-template-in-oly-object)  
+[Batch button (only in Writer)](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#batch-button-only-in-writer)  
+[Customizing captions for input fields](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#customizing-captions-for-input-fields)  
+[Input fields auto-change to checkboxes](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#input-fields-auto-change-to-checkboxes)  
+["Option" checkboxes](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#option-checkboxes)
+
+
 ## Compatibility
 
 **Fully backward compatible. Promised.**

@@ -2,6 +2,11 @@
 
 This page will guide you through your first steps with OLy.
 
+>[Launching for the 1<sup>st</sup> time](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#launching-for-the-first-time)  
+[How to work with OLy](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#how-to-work-with-oly)  
+[Templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#templates)  
+[Language settings](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#language-settings)  
+
 <h2>Launching for the first time</h2>
 
 Here we go: Create a new Writer document and click the OLy button. 

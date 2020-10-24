@@ -1,5 +1,12 @@
 # Understanding templates
 
+>[Input fields](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#input-fields)  
+[Editing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#editing-templates)  
+[Tags](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#how-to-use-tags)  
+[Customizing captions](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#customizing-captions-for-input-fields)  
+["Option" checkboxes](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#option-checkboxes)  
+[Include template in object](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object)  
+
 Templates are `*.ly` files that are located in OLy's template folder. You can view (and change) its location in the Config dialogue: see [Template path](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#template-path).
 
 ## Input fields
