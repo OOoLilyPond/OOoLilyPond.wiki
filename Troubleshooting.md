@@ -1,7 +1,7 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
-     .   .   .   .   .
+  *   *   *  
 
  ### Starting OOoLilyPond fails with an error message
 > **BASIC runtime error.  
