@@ -151,7 +151,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 For PNG images, you can specify a resolution. For good results, this value should at least be 300.  
-There is also an option to have transparent pixels instead of opaque white pixels in PNG images.
+You also have an option to have transparent pixels instead of opaque white pixels in PNG images.
   
 There is a dedicated page for this subject: [File formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats).
 
