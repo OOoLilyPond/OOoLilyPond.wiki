@@ -1,9 +1,9 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
-       * * *
+     \* \* \*
 
-> ### Starting OOoLilyPond fails with an error message
+ ### Starting OOoLilyPond fails with an error message
 > **BASIC runtime error.  
 > An exception occurred   
 > Type: com.sun.star.container.NoSuchElementException  
