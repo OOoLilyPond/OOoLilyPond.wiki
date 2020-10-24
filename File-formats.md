@@ -61,7 +61,7 @@ In OLy's Config dialogue, you need to specify the exact command line to be calle
 
 **For Linux and Mac**, this is easy: You can install the "pdf2svg" package via your package manager.  
 In the terminal, you should be able to install it with  
-`sudo apt-get install pdf2svg`.
+`sudo apt-get install pdf2svg`
 
 The default settings for the command line to be called should already be visible in the Config dialogue: 
 
