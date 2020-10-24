@@ -2,6 +2,12 @@
 
 OLy has some more features that go beyond the basic use you have learned in the [tutorial](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#tutorial). 
 
+>[Using an external editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#using-an-external-editor)  
+[Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats)  
+[Insert as separate images (system-by-system)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#insert-as-separate-images-system-by-system)  
+[Batch processing (only in Writer)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing-only-in-writer)  
+
+
 ## Using an external editor
 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well.  
