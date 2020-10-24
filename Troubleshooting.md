@@ -19,7 +19,8 @@ Other customizations in your LO installation might remain untouched by that. But
 3. Reinstall OOoLilyPond
 
 ## Execution aborts with error message "Incorrect property value"
-This happens due to a bug in LibreOffice 6.1.0 to 6.1.4 - In newer versions, the problem should be gone.
+This happens due to a [bug in LibreOffice 6.1.0 to 6.1.4](http://document-foundation-mail-archive.969070.n3.nabble.com/API-CHANGE-dropping-string-properties-which-use-vnd-sun-star-GraphicObject-URL-tp4235349p4247610.html).  
+In newer versions, the problem should be gone.
 
 The affected Versions are  
 * Writer: 6.1.0 and 6.1.1
