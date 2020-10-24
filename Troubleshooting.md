@@ -47,3 +47,4 @@ Writer uses a unique graphics type that Draw and Impress don't understand. Using
 
 Now you can set the [insert method](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#insert-images) for Writer back to "Direct".
 
+---
