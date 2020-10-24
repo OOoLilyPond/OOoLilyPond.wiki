@@ -37,14 +37,14 @@ The affected Versions are
 **If you copy-paste an OOoLilyPond object from a Writer document to a Draw/Impress document, the object is no more recognized as OOoLilyPond object (*"The selected object is not an OLy object"*) and can no more be edited.**
 
 
-When using the "Direct" [insert method](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#insert-images), 
+When using the "Direct" [insert method](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images), 
 Writer uses a unique graphics type that Draw and Impress don't understand. Using the "Via clipboard" insert method will make the object readable by Draw and Impress: 
 
-* In the [Config dialogue](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#configuration-dialogue), set the [insert method](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#insert-images) for Writer to "Via clipboard"
+* In the [Config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue), set the [insert method](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images) for Writer to "Via clipboard"
 * Re-compile the OLy object
 * Copy the object into the clipboard
 * Paste it into a Draw or Impress document. This copy can be edited in Draw/Impress.  
 
-Now you can set the [insert method](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#insert-images) for Writer back to "Direct".
+Now you can set the [insert method](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images) for Writer back to "Direct".
 
 ---

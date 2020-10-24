@@ -1,6 +1,6 @@
 ## File formats
 
-<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/format-dropdown-04.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-04.gif">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
@@ -65,12 +65,12 @@ In the terminal, you should be able to install it with
 
 The default settings for the command line to be called should already be visible in the Config dialogue: 
 
-<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/pdf2svg-linux-01.png">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-linux-01.png">
 
 As command in the first edit field you simply need `pdf2svg`. The checkbox for `"*.svg*"` needs to be activated. Leave the second edit field empty.
 
 That's all. The resulting command line will look similar to this (replace "klaus" with your actual user name):  
-`pdf2svg "/home/klaus/.cache/ooolilypond/tmp/OOoLilyPond.pdf" "/home/klaus/.cache/ooolilypond/tmp/OOoLilyPond.svg"`
+`pdf2svg "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.pdf" "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.svg"`
 
 Between the contents of the two edit fields, OLy inserts the filename `OOoLilyPond.pdf` preceeded by the correct path, wrapped in quotation marks - and (if the checkbox is activated) the same with `OOoLilyPond.svg`.
 
@@ -87,7 +87,7 @@ In the first edit field, specify the complete path to the executable file, wrapp
 `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
 The checkbox should not be activated, the second edit field must be empty.
 
-<img src="https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/pdf2svg-windows-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">
 
 As above, OLy inserts the PDF file name including its path.  
 In my case ("Klaus" is my user name) the resulting command line is:  
@@ -99,14 +99,14 @@ That's it.
 There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond). 
 
 * SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
-* probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/ooolilypond/OOoLilyPond/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)
+* probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)
 
 The "**SVG [-dcrop]**" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)  
 Attention, this requires LilyPond V. 2.19 or newer. Older LilyPond versions up to 2.18 didn't yet know the `-dcrop` parameter.
 
-The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/ooolilypond/OOoLilyPond/wiki/SVG-Manual-cropping#svg-manual-cropping).
+The "**SVG**" format is the only one that has no automatic cropping, so it requires you to do that manually. See [SVG: Manual cropping](https://github.com/OOoLilyPond/OOoLilyPond/wiki/SVG-Manual-cropping#svg-manual-cropping).
 
-"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/ooolilypond/OOoLilyPond/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates).
+"[SVG]" templates that date from an OLy version starting with 0.5 need some additional modification. If you haven't already done that in the past, here is a step-by-step guide: [SVG - Adapting older templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/SVG-Adapting-older-templates#svg-adapting-older-templates).
 
 ### **PNG**
 
@@ -115,7 +115,7 @@ No additional steps have to be taken before using it.
 
 The **Resolution** for PNG images can be specified. The default value (300) should be usable. Increasing this value will raise image quality, but also the file size.
 
-However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
+However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
 
 Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
 
