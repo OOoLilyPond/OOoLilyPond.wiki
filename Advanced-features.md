@@ -144,14 +144,14 @@ For ["Insert as separate images"](https://github.com/ooolilypond/OOoLilyPond/wik
 
 The following settings will be applied as specified in the OLy [config dialogue](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#configuration-dialogue):
 
-* default template (Writer)
-* default line width and staff size 
-* insert images: Via clipboard / Direct 
-* Include statement(s)
-* template path
-* Temporary file in document folder
-* format for image files
-* (for png format: resolution (dpi) and settings for transparent background)
+* [Default template (Writer)](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#template)
+* [Default line width and staff size](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#line-width) 
+* [Insert images: Via clipboard / Direct](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#insert-images) 
+* [Include statement(s)](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#include-statements)
+* [Template path](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#template-path)
+* [Temporary file in document folder](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#temporary-file-in-document-folder)
+* [Format for image files](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#format)
+* (for png format: [resolution (dpi) and settings for transparent background](https://github.com/ooolilypond/OOoLilyPond/wiki/Config#format))
 
 Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.  
 During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).

@@ -14,21 +14,21 @@ There are independent settings for Writer and for Impress/Draw.
 ### Template
 Choose the template that will be pre-selected when creating a new OLy object. 
 
-* ### Line Width
-* ### Staff Size
+* ### Line width
+* ### Staff size
 Here you can specify default values to be applied for every new OLy object.  
 If the **"From Template"** box is checked, OLy will instead use the values that are found in the selected template.
 
 ### "Anchor" and "Wrap" settings
 choose which options will be pre-selected in the OLy editor window. Those settings only exist in Writer documents. 
 
-### Insert Images
+### Insert images
 OLy knows two different methods to insert images into your document. By default, the "direct" method is used. 
 Usually there should be no need to change this setting. It should work well in LibreOffice and current versions of OpenOffice. 
 
 Only if you have an old version of OpenOffice (prior to 3.4.1) it might be necessary to choose the "via clipboard" method. (Maybe it's even better to update OpenOffice?) 
 
-### Keep Size & Crop Settings
+### Keep size & crop settings
 
 choose if this option in the OLy editor will be turned on or off by default.
 
@@ -68,7 +68,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 Despite being designed for "small" snippets that don't exceed one page, OLy can be used for demanding tasks.
 
-Using <a href="http://lilypond.org/doc/v2.19/Documentation/notation/including-lilypond-files.de.html">include files</a> helps keeping your main LilyPond file clear and comprehensible. If you have definitions for functions or variables that you use in multiple LilyPond documents, it's always a good option to have them in a separate include file. For example, <em><a href="https://openlilylib.org/index.html">openLilyLib</a></em> entirely relies on include files.
+Using <a href="http://lilypond.org/doc/v2.19/Documentation/notation/including-lilypond-files.de.html">include files</a> helps keeping your main LilyPond file clear and comprehensible. If you have definitions for functions or variables that you use in multiple LilyPond documents, it's always a good option to have them in a separate include file. For example, <em><a href="https://openlilylib.space/">openLilyLib</a></em> entirely relies on include files.
 
 When including a file that is <em>not</em> located in the same folder as the main <code>.ly</code> file (or in one of LilyPond's default folders), its path must be specified. Apart from providing the absolute path in every include statement, there is a more elegant solution: LilyPond allows to specify a list of folders where it looks for include files. IDEs like Frescobaldi make use of that option.
 
@@ -150,6 +150,9 @@ Only if no image could be created at all, this will be indicated by an error mes
 ![format-dropdown-01](https://raw.githubusercontent.com/ooolilypond/wiki-resources/master/images/format-dropdown-02.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
+For PNG images, you can specify a resolution. For good results, this value should at least be 300.  
+There is also an option to have transparent pixels instead of opaque white pixels in PNG images.
+  
 There is a dedicated page for this subject: [File formats](https://github.com/ooolilypond/OOoLilyPond/wiki/File-formats#file-formats).
 
 ## Buttons
