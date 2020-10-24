@@ -5,10 +5,10 @@
 ### October 2020
 ## New location
 
-In January 2017, the relaunched OOoLilyPond project had been moved to the openLilyLib repository here on GitHub.  
-The future of this repository is uncertain because openLilyLib itself has now been moved to a different location. 
+In January 2017, the relaunched OOoLilyPond project had been moved to the openLilyLib repository on GitHub.  
+The future of that repository is uncertain because openLilyLib itself has now been moved to a different location at GitLab. 
 
-Therefore, OOoLilyPond now has a dedicated repository of its own. 
+To be on the safe side, OOoLilyPond now has a dedicated repository of its own. 
 
 ---
 
