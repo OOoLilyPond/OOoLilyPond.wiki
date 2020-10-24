@@ -146,9 +146,10 @@ The following settings will be applied as specified in the OLy [config dialogue]
 
 * default template (Writer)
 * default line width and staff size 
-* insert images: Via clipboard (OpenOffice) / Direct (LibreOffice)
+* insert images: Via clipboard / Direct 
 * Include statement(s)
 * template path
+* Temporary file in document folder
 * format for image files
 * (for png format: resolution (dpi) and settings for transparent background)
 
