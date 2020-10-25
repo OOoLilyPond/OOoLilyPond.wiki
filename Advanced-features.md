@@ -11,6 +11,8 @@ OLy has some more features that go beyond the basic use you have learned in the 
 ## Using an external editor
 
 Probably you are used to a particular text editor when working on LilyPond files. Of course you can use it for OLy templates as well.  
+Also, OLy's built-in editor only has very limited capabilities. Working gets much more comfortable by using an external editor.
+
 The path to the template files can be found (and changed) in the configuration dialog. 
 
 ![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-05.gif)

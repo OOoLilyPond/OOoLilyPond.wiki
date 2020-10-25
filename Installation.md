@@ -22,4 +22,25 @@ After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and 
 
 Congratulations - you are now ready for the next chapter: [Tutorial](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#tutorial).
 
+## Recommended additional software
+
+With some additional software from the net, you can further increase the possibilities that OLy offers you.  
+Here are two recommendations that you should not miss: 
+
+### 1. Frescobaldi as external editor
+
+OLy's built-in text editor only has very limitied capabilities.  
+Working gets much more comfortable by [using an external editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#using-an-external-editor). 
+
+* **Frescobaldi** is a taylor-made editor for working with LilyPond files: 
+https://frescobaldi.org/  (Download: https://frescobaldi.org/download)
+
+### 2. PDF to SVG conversion
+
+For better image quality, you can use the [*PDF to SVG* file format](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg). The description there explains what to do and where to find the software. 
+
+In short: 
+
+* Linux/Mac: Install `pdf2svg` via your package manager
+* Windows: http://blog.alivate.com.au/poppler-windows/
 
