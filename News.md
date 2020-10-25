@@ -11,6 +11,10 @@ The future of that repository is uncertain because openLilyLib itself has now be
 
 To be on the safe side, OOoLilyPond now has a dedicated repository of its own. 
 
+### New release: 1.0.1
+
+[OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/tag/1.0.1) has been released.
+
 ---
 
 
