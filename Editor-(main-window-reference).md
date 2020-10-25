@@ -7,7 +7,7 @@ The white editor pane at the top offers a simple text editor.
 When editing an existing snippet, you will find its current LilyPond code here.  
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#template) you've chosen. 
 
-![editor-top-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-top-01.png)
+![editor-top-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-top-02.gif)
 
 ### Default Code
 This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code.  

@@ -20,7 +20,7 @@ Also don't worry if one message box says that LilyPond could not be executed. Ag
 
 Now you should see the OOoLilyPond Editor window.
 
-![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-02.gif)
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-03.gif)
 
 First, let's open the configuration dialog by clicking the "Config" button at the bottom.
 
@@ -53,7 +53,7 @@ After a few seconds, the editor window should disappear, and a newly created ima
 
 If you want to modify an existing OLy object, click on it to select it in Writer. Then, hit the "OLy" button.
 
-![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-02.gif)
+![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.gif)
 
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
 
