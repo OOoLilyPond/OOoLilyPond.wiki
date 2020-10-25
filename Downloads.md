@@ -11,6 +11,8 @@ All downloads including release notes can also be found on the [Release page](ht
 | --- | --- |
 | [OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1/OOoLilyPond-1.0.1.oxt) |  [OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1/OOoLilyPond-1.0.1_for_Apache_OpenOffice.oxt) |
 
+---
+
 ### Older Releases
 
 | for LibreOffice: | for OpenOffice: |
