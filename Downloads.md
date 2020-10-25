@@ -1,22 +1,27 @@
 # Downloads
 
-The installation files on this page are recommended for LibreOffice.
-
+OOoLilyPond is developed and tested on LibreOffice.  
 For OpenOffice, there are special versions. 
 The only difference is the method of automatic toolbar creation during the installation of the extension (provided in `Addons.xcu`). The extension code in both files is the same.  
-All downloads including versions for OpenOffice and release notes can also be found on the [Release page](https://github.com/OOoLilyPond/OOoLilyPond/releases).
+All downloads including release notes can also be found on the [Release page](https://github.com/OOoLilyPond/OOoLilyPond/releases).
 
 ## Download the latest version:
 
-* [OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1/OOoLilyPond-1.0.1.oxt)
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1/OOoLilyPond-1.0.1.oxt) |  [OOoLilyPond 1.0.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1/OOoLilyPond-1.0.1.for.Apache.OpenOffice.oxt) |
 
 ### Older Releases
 
-* [OOoLilyPond 1.0.0](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.0/OOoLilyPond-1.0.0.oxt)
-* [OOoLilyPond 0.5.11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.11/OOoLilyPond-0.5.11.oxt)
-* [OOoLilyPond 0.5.10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.10/OOoLilyPond-0.5.10.oxt)
-* [OOoLilyPond 0.5.9](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.9/OOoLilyPond-0.5.9.oxt)
-* [OOoLilyPond 0.5.8](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.8/OOoLilyPond-0.5.8.oxt)
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.0.0](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.0/OOoLilyPond-1.0.0.oxt) | [OOoLilyPond 1.0.0](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.0/OOoLilyPond-1.0.0_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 0.5.12](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.12/OOoLilyPond-0.5.12.oxt) | [OOoLilyPond 0.5.12](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.12/OOoLilyPond-0.5.12_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 0.5.11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.11/OOoLilyPond-0.5.11.oxt) | [OOoLilyPond 0.5.11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.11/OOoLilyPond-0.5.11_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 0.5.10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.10/OOoLilyPond-0.5.10.oxt) | [OOoLilyPond 0.5.10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.10/OOoLilyPond-0.5.10_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 0.5.9](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.9/OOoLilyPond-0.5.9.oxt) | [OOoLilyPond 0.5.9](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.9/OOoLilyPond-0.5.9_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 0.5.8](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.8/OOoLilyPond-0.5.8.oxt) | [OOoLilyPond 0.5.8](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.8/OOoLilyPond-0.5.8_for_Apache_OpenOffice.oxt) |
+
 * [OOoLilyPond 0.5.7](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.7/OOoLilyPond-0.5.7.oxt)
 * [OOoLilyPond 0.5.6](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.6/OOoLilyPond-0.5.6.oxt)
 * [OOoLilyPond 0.5.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.5/OOoLilyPond-0.5.5.oxt)
