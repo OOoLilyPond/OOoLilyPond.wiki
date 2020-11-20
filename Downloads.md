@@ -36,6 +36,7 @@ All downloads including release notes can also be found on the [Release page](ht
 
 ### Development
 
+* [OOoLilyPond 1.0.1-1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1-1/OOoLilyPond-1.0.1-1.oxt)
 * [OOoLilyPond 0.5.12rc12](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.12rc12/OOoLilyPond-0.5.12rc12.oxt)
 * [OOoLilyPond 0.5.12rc11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.12rc11/OOoLilyPond-0.5.12rc11.oxt)
 * [OOoLilyPond 0.5.12rc10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/0.5.12rc10/OOoLilyPond-0.5.12rc10.oxt)
