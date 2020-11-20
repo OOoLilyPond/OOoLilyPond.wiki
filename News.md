@@ -2,6 +2,15 @@
 
 ---
 
+> **November 2020**
+
+### New development version: 1.0.1-1
+
+[OOoLilyPond 1.0.1-1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1-1/OOoLilyPond-1.0.1-1.oxt) now can be used in **LibreOffice Calc** spreadsheets.  
+Still testing, so this version might not always behave like a stable release.
+
+---
+
 > **October 2020**
 
 ### New location
