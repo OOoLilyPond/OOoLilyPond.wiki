@@ -72,7 +72,15 @@ Let's have a look at an example: The snippet you just created is based on the te
 <a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-template-05.svg">
 
-In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by <code>%{OOoLilyPond<strong>Code</strong>%}</code>, <code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>, <code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom1</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom2</strong>%}</code>, <code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and <code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively, each terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
+In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by  
+<code>%{OOoLilyPond<strong>Code</strong>%}</code>,  
+<code>%{OOoLilyPond<strong>LineWidth</strong>%}</code>,  
+<code>%{OOoLilyPond<strong>StaffSize</strong>%}</code>,  
+<code>%{OOoLilyPond<strong>Custom1</strong>%}</code>,  
+<code>%{OOoLilyPond<strong>Custom2</strong>%}</code>,  
+<code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and  
+<code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively,  
+each of them terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
 (Those tags themselves are ignored by LilyPond because they are comments.)
 
 The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ Fields. Older OLy versions will simply ignore that.
