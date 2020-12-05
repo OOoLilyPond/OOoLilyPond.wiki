@@ -2,6 +2,17 @@
 
 ---
 
+> **December 2020**
+
+### New development version: 1.0.1-3
+
+As of [OOoLilyPond 1.0.1-3](https://github.com/OOoLilyPond/OOoLilyPond/releases/tag/1.0.1-3), the **Batch** button also is available in **Calc**, **Impress** and **Draw** documents.
+
+Some bugs already have been found and fixed.  
+Anyway, still testing, so this version might not always behave like a stable release.
+
+---
+
 > **November 2020**
 
 ### New development version: 1.0.1-1
