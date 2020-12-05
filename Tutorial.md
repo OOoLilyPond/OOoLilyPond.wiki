@@ -81,7 +81,7 @@ In the Editor window, there are seven text fields: the big "Code" area on top, a
 <code>%{OOoLilyPond<strong>Custom3</strong>%}</code> and  
 <code>%{OOoLilyPond<strong>Custom4</strong>%}</code> respectively,  
 each of them terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
-(Those tags themselves are ignored by LilyPond because they are comments.)
+(Those tags themselves are ignored by LilyPond because they are comments. In LilyPond files, <code>%{</code> and <code>%}</code> indicate the beginning and end of a *block comment*.)
 
 The last line from the above code example changes the appearance of the editor window:  
 <code>%{OOoLilyPondCustom1<strong>Label</strong>%}<strong>Transpose:</strong>%{OOoLilyPondEnd%}</code>  
