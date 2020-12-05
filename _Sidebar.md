@@ -49,3 +49,5 @@
 [Bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector)  
 
 ### [Troubleshooting](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#troubleshooting)
+  
+  
