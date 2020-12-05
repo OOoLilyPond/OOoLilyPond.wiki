@@ -89,6 +89,8 @@ It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (per
 
 All remaining parts of the template stay "invisible" to the user and cannot be changed. Don't worry, you can modify existing templates and create your own.
 
+If you want to paste ordinary code from existing `*.ly`files into OLy, use the template `Direct to LilyPond`. It only consists of a "Code" tag pair and contains no "invisible" parts at all. 
+
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-dropdown-03.gif">
