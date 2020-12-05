@@ -83,7 +83,9 @@ In the Editor window, there are seven text fields: the big "Code" area on top, a
 each of them terminated by <code>%{OOoLilyPond<strong>End</strong>%}</code>.  
 (Those tags themselves are ignored by LilyPond because they are comments.)
 
-The last line changes the appearance of the editor window. It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ Fields. Older OLy versions will simply ignore that.
+The last line from the above code example changes the appearance of the editor window:  
+<code>%{OOoLilyPondCustom1<strong>Label</strong>%}<strong>Transpose:</strong>%{OOoLilyPondEnd%}</code>  
+It tells OLy to replace the "Custom 1" caption by "Transpose:". The comment (percent) sign at the beginning is necessary to keep the line invisible for LilyPond. As of version 0.5.12, OLy can use this mechanism to replace the caption of the _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ Fields. Older OLy versions will simply ignore that.
 
 All remaining parts of the template stay "invisible" to the user and cannot be changed. Don't worry, you can modify existing templates and create your own.
 
