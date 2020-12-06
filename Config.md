@@ -86,7 +86,7 @@ That string may contain one or multiple include statements as described in the <
 For example, if I need to specify two paths  
 <code>C:\Users\Klaus\Documents\MyScores</code> and <code>D:\MyLibrary</code>,  
 the resulting string reads:  
-<code>-I"C:/Users/Klaus/Documents/MyScores/" -I"D:/MyLibrary/</code>  
+<code>-I"C:/Users/Klaus/Documents/MyScores/" -I"D:/MyLibrary/"</code>  
 (Note that LilyPond expects the paths to be written with forward slashes, even in Windows. Don't worry, if you use backward slashes, OLy will replace them for you.)
 
 In addition, OLy will first look for include files in the folder where your LibreOffice document is located. This makes it easier to work with documents you have received from other users. No need to place their include files inside your own include folders. Just leave them in the same folder as the LibreOffice document.
