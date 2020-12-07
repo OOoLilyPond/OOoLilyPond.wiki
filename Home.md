@@ -1,6 +1,10 @@
 # OOoLilyPond
 
-OOoLilyPond (OLy) is a LibreOffice/OpenOffice extension to include LilyPond music fragments in text documents.
+OOoLilyPond (OLy) is a LibreOffice/OpenOffice extension to include LilyPond music fragments in  
+* text documents (Writer),  
+* spreadsheets (Calc),  
+* presentations (Impress) and  
+* drawings (Draw).
 
 ![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.gif)
 
@@ -25,7 +29,7 @@ Your toolbars in Writer, Impress and Draw should now have a new "OLy" button whi
 
 OOoLilyPond (Oly) enables you to enter LilyPond code from within your Office document.  
   Both the resulting image and its source code will be embedded within the document.  
-  No need to keep any additional files other than the Writer/Draw/Impress document itself.
+  No need to keep any additional files other than the Writer/Calc/Impress/Draw document itself.
 
 To create a new OLy object, just click the "OLy" button and an editor window will open. Enter some LilyPond code and click the "LilyPond" button. After successful compiling, the editor window will close and the resulting image will be visible in your document. 
 
