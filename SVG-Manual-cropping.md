@@ -24,4 +24,4 @@ When editing an existing OLy object, you won't always have to repeat the croppin
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/keep-size-02.gif">
 
-In the <em>Config</em> dialog, you can specify if you want this option to be turned on or off by default. There are independent settings for Writer and Impress/Draw.
+In the <em>Config</em> dialog, you can specify if you want this option to be turned on or off by default. There are independent settings for Writer, Calc, Impress and Draw.
