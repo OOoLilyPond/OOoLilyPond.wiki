@@ -8,14 +8,15 @@ This dialogue window offers the settings to customize OLy to your needs.
 [Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
 [Buttons](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#buttons)
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-04.gif)
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-05.gif)
 
-## Default values for Writer / for Impress and Draw
+## Default values for Writer / Calc / Impress / Draw
 
 Here you can set the default values for OLy.  
-There are independent settings for Writer and for Impress/Draw.
+There are independent settings for Writer, Calc, Impress and for Draw.  
+Click on the Tab-like buttons to select for which document type you want to change your defaults.
 
-![config-default-values-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-values-03.gif)
+![config-default-values-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-values-04.gif)
 
 ### Template
 Choose the template that will be pre-selected when creating a new OLy object. 
@@ -26,7 +27,7 @@ Here you can specify default values to be applied for every new OLy object.
 If the **"From Template"** box is checked, OLy will instead use the values that are found in the selected template.
 
 ### "Anchor" and "Wrap" settings
-choose which options will be pre-selected in the OLy editor window. Those settings only exist in Writer documents. 
+Choose which options will be pre-selected in the OLy editor window. "Anchor" settings exist in Writer and Calc documents, "Wrap" settings only in Writer documents. 
 
 ### Insert images
 OLy knows two different methods to insert images into your document. By default, the "direct" method is used. 
@@ -36,16 +37,8 @@ Only if you have an old version of OpenOffice (prior to 3.4.1) it might be neces
 
 ### Keep size & crop settings
 
-choose if this option in the OLy editor will be turned on or off by default.
+Choose if [this option in the OLy editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings) will be turned on or off by default.
 
-### Include template in OLy object
-
-This setting is used for Writer *and* for Impress/Draw documents.
-
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/include-template-checkbox-02.gif">
-
-OLy can save the content of the current template file inside an OLy object. This feature is described here:  
-[Understanding templates - Include template in OLy object](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object)
 
 ## Appearance
 
@@ -107,6 +100,14 @@ In addition, if the template folder doesn't contain a matching file, OLy will se
 Templates in subfolders are recognized, but they won't be listed in the Editor window.  
 If you have old templates that might still be used by some existing documents but not needed for creating new OLy objects, subfolders are a good place for them.
 
+### Include template in OLy object
+
+Select if you want to turn this feature on or off by default. The setting is valid for all document types.
+
+OLy can save the content of the current template file inside an OLy object. This feature is described here:  
+[Understanding templates - Include template in OLy object](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object)
+
+
 ### Ext. Editor Executable
 
 Here you can specify the executable file of an [external text editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#using-an-external-editor). With the "Select" button you can use a dialogue window from your OS to pick the right file. 
@@ -153,7 +154,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-02.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-05.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 For PNG images, you can specify a resolution. For good results, this value should at least be 300.  
@@ -163,7 +164,7 @@ There is a dedicated page for this subject: [File formats](https://github.com/OO
 
 ## Buttons
 
-![config-buttons-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-buttons-01.png)
+![config-buttons-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-buttons-02.gif)
 
 ### Restore Templates
 restores the original templates delivered with OLy.  
