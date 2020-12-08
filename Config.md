@@ -2,7 +2,7 @@
 
 This dialogue window offers the settings to customize OLy to your needs.
 
->[Default values for Writer / for Draw and Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#default-values-for-writer--for-impress-and-draw)  
+>[Default values for Writer / Calc / Impress / Draw](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#default-values-for-writer--calc--impress--draw)  
 [Appearance](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#appearance)  
 [Paths, executables etc.](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
 [Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
