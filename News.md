@@ -4,7 +4,20 @@
 
 > **December 2020**
 
-### New development version: 1.0.1-3
+### New Release: 1.1.0
+
+OOoLilyPond now supports all "main" document types in LibreOffice and OpenOffice:  
+OLy objects and batch processing are now possible in  
+* text documents (Writer)  
+* spreadsheets (Calc)  
+* presentations (Impress)  
+* drawings (draw)
+
+Improvement: "Keep size & crop settings" is now a per-object setting.
+
+
+
+#### New development version: 1.0.1-3
 
 As of [OOoLilyPond 1.0.1-3](https://github.com/OOoLilyPond/OOoLilyPond/releases/tag/1.0.1-3), the **Batch** button also is available in **Calc**, **Impress** and **Draw** documents.
 
@@ -15,7 +28,7 @@ Anyway, still testing, so this version might not always behave like a stable rel
 
 > **November 2020**
 
-### New development version: 1.0.1-1
+#### New development version: 1.0.1-1
 
 [OOoLilyPond 1.0.1-1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/1.0.1-1/OOoLilyPond-1.0.1-1.oxt) now can be used in **LibreOffice Calc** spreadsheets.  
 Still testing, so this version might not always behave like a stable release.
