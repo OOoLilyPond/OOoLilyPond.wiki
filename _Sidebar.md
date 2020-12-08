@@ -16,7 +16,7 @@
 [Using an external editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#using-an-external-editor)  
 [Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats)  
 [Separate images](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#insert-as-separate-images-system-by-system)  
-[Batch processing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing-only-in-writer)  
+[Batch processing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing)  
 
 ### [Understanding templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#understanding-templates)  
 [Input fields](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#input-fields)  
@@ -29,7 +29,7 @@
 ### [Editor (main window reference)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#editor-main-window-reference)  
 
 ### [Configuration dialogue (reference)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue)  
-[Default values](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#default-values-for-writer--for-impress-and-draw)  
+[Default values](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#default-values-for-writer--calc--impress--draw)  
 [Appearance](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#appearance)  
 [Paths, executables etc.](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
 [Format](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)  
