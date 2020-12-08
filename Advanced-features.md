@@ -15,7 +15,7 @@ Also, OLy's built-in editor only has very limited capabilities. Working gets muc
 
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-05.gif)
+![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-06.gif)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
@@ -50,13 +50,15 @@ If you don't mind installing a small piece of additional software, **I would rec
 
 ## Insert as separate images (system-by-system)
 
+### only in text documents (Writer)
+
 If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/single-vs-separate-01.png">
 
 However, there are some requirements:
 
-* This feature only is available in Writer documents. (It requires a macro iterating through all embedded images which is not possible in Draw or Impress.)
+* This feature only is available in Writer documents. (It only makes sense if subsequent images can be automatically arranged below each other.)
 * The snippet must include `lilypond-book-preamble.ly`.  
 The preamble not only removes white borders but also produces separate image files.  
 Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc.  
@@ -69,7 +71,7 @@ Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/separate-images-checkbox-02.gif">
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images.  
-In the Config dialogue, you can specify a default setting which will be applied to new snippets.  
+In the Config dialogue, you can specify a default setting for Writer which will be applied to new snippets.  
 (Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
@@ -108,7 +110,7 @@ To avoid this problem, you can uncheck the _"insert as separate images"_ checkbo
 
 Alternatively, if you want to create a new snippet based on an existing one, you can copy its _code_ from the OLy editor window into the clipboard. Now create a new OLy object and insert the code from the clipboard.
 
-## Batch processing (only in Writer)
+## Batch processing
 
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-button-01.png">
@@ -118,8 +120,12 @@ It opens a new dialogue that lets you specify search-and-replace expressions.
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-left-03.png">
 
-This "Batch" function will not care about which objects are selected in Writer.  
-Once you hit the "Start" button, it will iterate through all OLy objects in the document. 
+This "Batch" function will not care about which objects are selected in the document.  
+Once you hit the "Start" button, it will iterate through all OLy objects in the document.  
+
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-top-01.gif">
+
+In Calc, Impress and Draw, you can choose to search on all spreadsheets/slides/pages instead of the current one only. In Writer, the search always affects the entire document.
 
 
 * OLy reads the object and checks if it matches your search criteria (to have all objects processed, choose "no condition").  
@@ -137,7 +143,7 @@ Hint: In the _Code_ field, it's also possible to search for comments, e.g.
 
 During batch compilation, ["anchor" and "wrap" settings](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-04.png">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-01.gif">
 
 If you activate the **"Create backup" option**, OLy will save a copy of your text document first.  
 This option only is available if the document has already been saved and thus already has a file name. 
@@ -146,13 +152,14 @@ You will find this backup in the same folder with a timestamp added to the file 
 For example, if your document is named `Test.odt` and a backup is created on March 7th 2020 at 15:55:02, the latter will be named  
 `Test_2020-03-07_15-55-02.odt`.
 
-You can choose to ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings). 
+* For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+The same settings also exist for 
+* ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) (Writer only) and  
+* ["include template in OLy object"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).
 
-For ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) and ["include template in object"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+The following settings will be applied as specified for the current document type in the OLy [config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):
 
-The following settings will be applied as specified in the OLy [config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):
-
-* [Default template (Writer)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#template)
+* [Default template](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#template)
 * [Default line width and staff size](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#line-width) 
 * [Insert images: Via clipboard / Direct](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images) 
 * [Include statement(s)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#include-statements)
@@ -161,8 +168,6 @@ The following settings will be applied as specified in the OLy [config dialogue]
 * [Format for image files](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)
 * (for png format: [resolution (dpi) and settings for transparent background](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format))
 
-Regarding multi-image objects (using the "insert as separate images" option), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.  
+Regarding multi-image objects (using the "insert as separate images" option, Writer only), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.  
 During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
-The Batch button is **only available in Writer documents**.  
-(Batch processing requires access to all graphic objects in the document. Unfortunately, in LibreOffice and OpenOffice only Writer documents have that feature, but it's not available in Draw or Impress.)
