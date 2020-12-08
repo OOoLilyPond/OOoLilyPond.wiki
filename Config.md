@@ -61,7 +61,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-02.gif)
+![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-03.gif)
 
 ### Include statement(s)
 
