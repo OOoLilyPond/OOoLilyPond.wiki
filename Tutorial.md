@@ -26,7 +26,7 @@ First, let's open the configuration dialog by clicking the "Config" button at th
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-04.gif)
+![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-05.gif)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, you need to specify the executable file for LilyPond. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
 
@@ -59,7 +59,7 @@ The Editor window will show the code as it has been entered before. Here you can
 
 To insert a new OLy object, just make sure that no existing object is selected when hitting the "OLy" button.
 
-In Writer, the OLy editor window offers you some "Anchor" and "Wrap" settings that determine how the resulting image will be placed into the text. These are the same settings you probably know from Writer when formatting images inside a text document.
+In Writer and Calc, the OLy editor window offers you some "Anchor" and "Wrap" (Writer only) settings that determine how the resulting image will be placed into the page content. These are the same settings you probably know from Writer or Calc when formatting images inside a text document or spreadsheet.
 
 <h2>Templates</h2>
 

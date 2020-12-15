@@ -14,7 +14,7 @@ In LibreOffice,
 * Probably you will now be requested to restart LibreOffice.
 
 After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Draw and Impress. It contains an "OLy" button that launches the extension.  
-(The "Batch" button will only appear in Writer. It is discussed in a later chapter: [Advanced features - Batch processing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing-only-in-writer))
+(The "Batch" button is discussed in a later chapter: [Advanced features - Batch processing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing))
 
 ![OLy button](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-button-01.png)
 

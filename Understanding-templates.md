@@ -78,7 +78,7 @@ Typical templates (the ones without `SVG` inside the file name) contain the line
 
 The "Edit" button  will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
 
-![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-editor-01.png)
+![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-editor-02.gif)
 
 Be careful: Changing an existing template will affect **all** OLy objects that are based on it. Therefore it might be preferrable to choose a new name. 
 
@@ -147,7 +147,7 @@ Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" to "
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/options-unlabeled-03.gif">
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
-Those values can "switch" sections of code on or off. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
+Those values can **"switch" sections of code on or off**. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
 
 Likewise, code between the tags `%{OOoLilyPondOption3False%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `False` and will be commented out if *Option 3* is `True`.
 
@@ -206,7 +206,7 @@ Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the t
 
 It's also possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/include-template-checkbox-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/include-template-checkbox-03.gif">
 
 If you send your document to someone else, now you don't have to worry about missing templates.
 

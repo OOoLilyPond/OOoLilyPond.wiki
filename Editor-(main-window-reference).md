@@ -80,7 +80,7 @@ In your office document, you should now see the musical snippet you've just crea
 ![editor-left-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-left-02.gif)
 
 ## "Anchor" and "Wrap" options
-(only for Writer documents)
+(only for Writer and Calc documents)
 
 Here you can pre-configure how LibreOffice / OpenOffice will treat the resulting image inside your text document.  
 These options are the same as those you can apply to existing images inside the text.
@@ -92,6 +92,8 @@ If you are editing an existing OLy object, this option makes OLy remember its di
 This option can be helpful when you use the SVG file format which requires [manual cropping](https://github.com/OOoLilyPond/OOoLilyPond/wiki/SVG-Manual-cropping#svg-manual-cropping).
 
 ## Insert as separate images (system-by-system)
+
+(only for Writer documents)
 
 If your musical snippet consists of multiple lines (systems), OLy can insert them as separate images instead of one single image for the whole score. For details see [Advances features - Separate images](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#insert-as-separate-images-system-by-system)
 
