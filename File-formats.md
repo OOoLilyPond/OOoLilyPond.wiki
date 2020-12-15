@@ -7,7 +7,7 @@
 
 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-04.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-06.gif">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
