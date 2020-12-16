@@ -55,18 +55,18 @@ The thing is, even on <em>your</em> computer, LilyPond can use its own fonts wit
 
 Which font files is LilyPond looking for? That depends on your LilyPond version.
 
-<strong>Version 2.18.2 and earlier</strong>
+* <strong>Version 2.18 and earlier</strong>
 
-According to the <a href="http://lilypond.org/doc/v2.18/Documentation/notation/fonts.html">2.18 Notation Reference</a>, the <em>roman</em> (serif) font defaults to "New Century Schoolbook".
-Well, to be exact, it's the four files <code>CenturySchL-Bold.otf</code>, <code>CenturySchL-BoldItal.otf</code>, <code>CenturySchL-Ital.otf</code> and <code>CenturySchL-Roma.otf</code> which will show up as "Century Schoolbook L" font family.
+  According to the <a href="http://lilypond.org/doc/v2.18/Documentation/notation/fonts.html">2.18 Notation Reference</a>, the <em>roman</em> (serif) font defaults to "New Century Schoolbook".
+  Well, to be exact, it's the four files <code>CenturySchL-Bold.otf</code>, <code>CenturySchL-BoldItal.otf</code>, <code>CenturySchL-Ital.otf</code> and <code>CenturySchL-Roma.otf</code> which will show up as "Century Schoolbook L" font family.
 
-Installing those four font files on your system might do the trick. On <strong>Linux</strong> (Ubuntu Studio 16.04) it worked well for me, but on <strong>Windows</strong> 7 only the bold and italic version were available to the system. So there must be a better solution. 
+  Installing those four font files on your system might do the trick. On <strong>Linux</strong> (Ubuntu Studio 16.04) it worked well for me, but on <strong>Windows</strong> 7 only the bold and italic version were available to the system. So there must be a better solution. 
 
-In addition, the <a href="http://lilypond.org/doc/v2.18/Documentation/notation/fonts.html">2.18 Notation Reference</a> tells that there are no default fonts for <em>sans</em> and <em>typewriter</em>, so different computers will produce different output. 
+  In addition, the <a href="http://lilypond.org/doc/v2.18/Documentation/notation/fonts.html">2.18 Notation Reference</a> tells that there are no default fonts for <em>sans</em> and <em>typewriter</em>, so different computers will produce different output. 
 
-<strong>Version 2.19</strong>
+* <strong>Version 2.19</strong> and newer
 
-In the <a href="http://lilypond.org/doc/v2.19/Documentation/notation/fonts.html">2.19 Notation Reference</a> you can see that LilyPond now provides fonts for all three font families: <em>roman</em>, <em>sans</em> and <em>typewriter</em> now default to "TeXGyreSchola", "TeXGyreHeros" and "TeXGyreCursor".
+  In the <a href="http://lilypond.org/doc/v2.19/Documentation/notation/fonts.html">2.19 Notation Reference</a> you can see that LilyPond now provides fonts for all three font families: <em>roman</em>, <em>sans</em> and <em>typewriter</em> now default to "TeXGyreSchola", "TeXGyreHeros" and "TeXGyreCursor".
 
-These are the fonts you are requested to install, see above. They work with old and new LilyPond versions.
+  These are the fonts you are requested to install, see above. They work with old and new LilyPond versions.
 [<sup>(back)</sup>](#footnote1source)
