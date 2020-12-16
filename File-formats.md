@@ -66,36 +66,36 @@ However, as a second step, this PDF file has to be converted into an SVG file wh
 That means, you will have to install an additional conversion software.  
 In OLy's Config dialogue, you need to specify the exact command line to be called. 
 
-**For Linux and Mac**, this is easy: You can install the "pdf2svg" package via your package manager.  
+* **For Linux and Mac**, this is easy: You can install the "pdf2svg" package via your package manager.  
 In the terminal, you should be able to install it with  
-`sudo apt-get install pdf2svg`
+`sudo apt-get install pdf2svg`  
+  
+The default settings for the command line to be called should already be visible in the Config dialogue:  
 
-The default settings for the command line to be called should already be visible in the Config dialogue: 
-
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-linux-01.png">
-
-As command in the first edit field you simply need `pdf2svg`. The checkbox for `"*.svg*"` needs to be activated. Leave the second edit field empty.
-
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-linux-01.png">  
+  
+As command in the first edit field you simply need `pdf2svg`. The checkbox for `"*.svg*"` needs to be activated. Leave the second edit field empty.  
+  
 That's all. The resulting command line will look similar to this (replace "klaus" with your actual user name):  
-`pdf2svg "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.pdf" "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.svg"`
-
+`pdf2svg "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.pdf" "/home/klaus/.cache/OOoLilyPond/tmp/OOoLilyPond.svg"`  
+  
 Between the contents of the two edit fields, OLy inserts the filename `OOoLilyPond.pdf` preceeded by the correct path, wrapped in quotation marks - and (if the checkbox is activated) the same with `OOoLilyPond.svg`.
 
-**For Windows**, a suitable third-party tool has to be installed at your own risk. 
-At the moment, the only one I know of can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1): 
-
+* **For Windows**, a suitable third-party tool has to be installed at your own risk. 
+At the moment, the only one I know of can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):  
+  
 http://blog.alivate.com.au/poppler-windows/  
-Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z
-
-There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).
-
+Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z  
+  
+There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).  
+  
 Back to the Config dialogue: 
 In the first edit field, specify the complete path to the executable file, wrapped in quotation marks, add a whitespace and the parameter `-svg` (for example  
 `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
-The checkbox should not be activated, the second edit field must be empty.
-
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">
-
+The checkbox should not be activated, the second edit field must be empty.  
+  
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">  
+  
 As above, OLy inserts the PDF file name including its path.  
 In my case ("Klaus" is my user name) the resulting command line is:  
 `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg "C:\Users\Klaus\AppData\Local\Temp\OOoLilyPond.pdf"`
