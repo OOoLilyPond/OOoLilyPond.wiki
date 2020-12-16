@@ -59,4 +59,4 @@ All downloads including release notes can also be found on the [Release page](ht
 * [OOoLilyPond 0.4.2rc7-de](http://joramberger.de/files/ooolilypond-0.4.2rc7-de.oxt)
 * [OOoLilyPond 0.4.1rc1](http://www.hartmann-weine.ch/OOoLilyPond-0.4.1rc1.oxt)
 
-See the complete [Version history](https://github.com/OOoLilyPond/OOoLilyPond/blob/master/Version%20history.txt).
+See the complete [Version history](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Version-history#version-history).
