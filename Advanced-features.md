@@ -153,7 +153,7 @@ For example, if your document is named `Test.odt` and a backup is created on Mar
 `Test_2020-03-07_15-55-02.odt`.
 
 * For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
-The same settings also exist for 
+The same options also exist for 
 * ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) (Writer only) and  
 * ["include template in OLy object"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).
 
