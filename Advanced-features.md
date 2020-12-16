@@ -52,7 +52,9 @@ If you don't mind installing a small piece of additional software, **I would rec
 
 ### only in text documents (Writer)
 
-If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.
+If the snippet contains multiple lines, OLy can insert each of them as a separate image (like the system-by-system insertion mode does in lyLuaTEX). Between these images, OLy then starts new paragraphs.  
+
+In text documents, this feature allows using larger snippets that even exceed one page. Automatic page breaks can happen between those images just like they can happen between paragraphs with ordinary text.
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/single-vs-separate-01.png">
 
