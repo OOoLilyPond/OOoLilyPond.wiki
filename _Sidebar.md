@@ -50,4 +50,7 @@
 
 ### [Troubleshooting](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#troubleshooting)
   
+### [Version history](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Version-history#version-history)
   
+
+   
