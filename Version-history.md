@@ -362,16 +362,18 @@ https://github.com/openlilylib/LO-ly
 
 ### Version 0.4.0:
 
-http://ooolilypond.sourceforge.net/
-https://sourceforge.net/projects/ooolilypond/
+http://ooolilypond.sourceforge.net/  
+https://sourceforge.net/projects/ooolilypond/  
 http://extensions.openoffice.org/de/project/ooolilypond
-(direct download:)
+
+(direct download:)  
 https://downloads.sourceforge.net/project/ooolilypond/ooolilypond/OOoLilyPond-0.4.0/OOoLilyPond-0.4.0.oxt?r=&ts=1484832348&use_mirror=netix
 
 ### Version 0.4.1rc1:
 
 https://sourceforge.net/p/ooolilypond/discussion/614285/thread/d200563d/#52fd/5aef
-(direct download:)
+
+(direct download:)  
 http://www.hartmann-weine.ch/OOoLilyPond-0.4.1rc1.oxt
 
 
