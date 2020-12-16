@@ -48,7 +48,7 @@ Choose if [this option in the OLy editor](https://github.com/OOoLilyPond/OOoLily
 
 The language of the user interface can be changed by selecting a language file in the <em>Config</em> dialog.
 
-At the moment, English, French and German are available, and we have a partial translation into Spanish.  
+At the moment, English, French, German and Spanish are available.  
 OLy will offer you all files that it can find in the [language file path](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#language-file-path) (its location can be found below in the <em>Config</em> dialog). Those language files contain all the strings that OLy needs for dialogs and messages.
 
 In case you think that your native language is missing here, and you feel like contributing some work, you can translate one of [those files](https://github.com/OOoLilyPond/OOoLilyPond/tree/master/extension/Language) into your language. They contain some helpful comments (that don't need to be translated), so you will easily find your way.  
