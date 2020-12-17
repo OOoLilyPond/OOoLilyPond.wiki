@@ -27,7 +27,7 @@ This release includes some changes to the language files. So, after updating to 
 (Your current language files will be backed up in a subfolder. If you like, you can delete that subfolder.)
 
 
-# 1.0.0
+# 1.0.1
 ### Changes to OOoLilyPond 1.0.1 since 1.0.0 (October 2020):
 
 * New feature: Option to save temporary LY file into LO document folder
