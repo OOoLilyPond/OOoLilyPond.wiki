@@ -154,7 +154,7 @@ You will find this backup in the same folder with a timestamp added to the file 
 For example, if your document is named `Test.odt` and a backup is created on March 7th 2020 at 15:55:02, the latter will be named  
 `Test_2020-03-07_15-55-02.odt`.
 
-* For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings. 
+* For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings.  
 The same options also exist for 
 * ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) (Writer only) and  
 * ["include template in OLy object"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).
