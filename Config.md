@@ -131,7 +131,7 @@ After successful compiling, `OOoLilyPondTemp.ly` and other files matching `OOoLi
 ### External PDF to SVG conversion command
 
 As of Version 0.5.11, OLy supports calling an external PDF-to-SVG conversion software. Its command line can be configured here.  
-A detailed explanation can be found in [File formats: PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) on this page. 
+A detailed explanation can be found in [File formats: PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg). 
 
 ### LilyPond Executable
 
