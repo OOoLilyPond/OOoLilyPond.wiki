@@ -42,7 +42,7 @@ OOoLilyPond (OLy) works with recent versions of LibreOffice and OpenOffice. Olde
 
 (Some partial incompatibilities have occured in LibreOffice 6.1.0 to 6.1.4 - see [Troubleshooting](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)).
 
-Any content (LilyPond code, templates, OLy configuration files) created with/for older OLy versions (OLy 0.3.x, OLy 0.4.x, OLy 0.5.x) will work with OLy 1.0.x, but not necessarily vice versa.
+Any content (LilyPond code, templates, OLy configuration files) created with/for older OLy versions (OLy 0.3.x, OLy 0.4.x, OLy 0.5.x) will work with OLy 1.1.x, but not necessarily vice versa.
 
 
 [LibreOffice]: http://libreoffice.org/

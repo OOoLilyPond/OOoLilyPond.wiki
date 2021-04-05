@@ -1,6 +1,15 @@
 # +++ News +++
 
 ---
+> **April 2021**
+
+### New Release: 1.1.1
+
+Improvement:  
+During batch processing, there is a small window that displays the progress of the current operation. It also contains a button to abort batch processing.
+
+
+---
 
 > **December 2020**
 

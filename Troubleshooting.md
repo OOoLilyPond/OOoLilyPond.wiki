@@ -12,7 +12,8 @@ If OOoLilyPond gives you any further headache, you can [open an issue](https://g
 
 ---
 
- ### Starting OOoLilyPond fails with an error message
+### Starting OOoLilyPond fails with an error message
+
 > **BASIC runtime error.  
 > An exception occurred   
 > Type: com.sun.star.container.NoSuchElementException  
@@ -32,6 +33,7 @@ Other customizations in your LO installation might remain untouched by that. But
 ---
 
 ### OOoLilyPond objects created in Writer are not recognized in Draw or Impress
+
 **If you copy-paste an OOoLilyPond object from a Writer document to a Draw/Impress document, the object is no more recognized as OOoLilyPond object (*"The selected object is not an OLy object"*) and can no more be edited.**
 
 
