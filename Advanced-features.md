@@ -147,7 +147,7 @@ During batch compilation, ["anchor" and "wrap" settings](https://github.com/OOoL
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-01.gif">
 
-If you activate the **"Create backup" option**, OLy will save a copy of your text document first.  
+If you activate the **"Create backup" option**, OLy will save a copy of your LibreOffice/OpenOffice document first.  
 This option only is available if the document has already been saved and thus already has a file name. 
 
 You will find this backup in the same folder with a timestamp added to the file name.  
@@ -173,3 +173,8 @@ The following settings will be applied as specified for the current document typ
 Regarding multi-image objects (using the "insert as separate images" option, Writer only), only one of the corresponding images (the one with the lowest image number) is selected and recompiled.  
 During this process, all other images belonging to the same object will be erased and the compilation process will produce new images (see above).
 
+As of OLy 1.1.1 there is a small window that displays the progress of the current operation. It also contains a button to abort batch processing:
+
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/abort-dialog-01.gif">
+  
+  
