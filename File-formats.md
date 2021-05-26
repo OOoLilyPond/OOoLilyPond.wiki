@@ -81,37 +81,36 @@ In OLy's Config dialogue, you need to specify the exact command line to be calle
   
   Between the contents of the two edit fields, OLy inserts the filename `OOoLilyPond.pdf` preceeded by the correct path, wrapped in quotation marks - and (if the checkbox is activated) the same with `OOoLilyPond.svg`.
 
-* **For Windows**, a suitable third-party tool has to be installed at your own risk. 
+* **For Windows**, a suitable third-party tool has to be installed at your own risk.  
 At the moment, you have the choice between two options:
 
   *  1.) **[PdfToCairo](http://blog.alivate.com.au/poppler-windows/)** is a lightweight solution, free but not open source. It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):  
       
-    Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z  
+      Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z  
+      There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).  
     
-    There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).  
-    
-    Back to the Config dialogue: 
-    In the first edit field, specify the complete path to the executable file, wrapped in quotation marks, add a whitespace and the parameter `-svg` (for example  
-    `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
-    The checkbox should not be activated, the second edit field must be empty.  
+      Back to the Config dialogue: 
+      In the first edit field, specify the complete path to the executable file, wrapped in quotation marks, add a whitespace and the parameter `-svg` (for example  
+      `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
+      The checkbox should not be activated, the second edit field must be empty.  
   
-    <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">  
+      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">  
   
-    As above, OLy inserts the PDF file name including its path.  
-    In my case ("Klaus" is my user name) the resulting command line is:  
-    `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg "C:\Users\Klaus\AppData\Local\Temp\OOoLilyPond.pdf"`
+      As above, OLy inserts the PDF file name including its path.  
+      In my case ("Klaus" is my user name) the resulting command line is:  
+      `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg "C:\Users\Klaus\AppData\Local\Temp\OOoLilyPond.pdf"`
 
   *  2.) **[Inkscape](https://inkscape.org/)** is a rather big download, but well-known and open source.  
-    Maybe you already have it on your PC. If not, you can download it here:  
-    https://inkscape.org/release/1.1/platforms/  
-    You'll need Version 1.1 (or later).
+      Maybe you already have it on your PC. If not, you can download it here:  
+      https://inkscape.org/release/1.1/platforms/  
+      You'll need Inkscape V. 1.1 (or later) and OLy V. 1.1.2 (or later).
     
-    In the [Config dialog](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc), go to the "External PDF to SVG conversion command" text field and insert  
-`"C:\Program Files\Inkscape\bin\inkscape.exe" --export-type="svg" --pdf-poppler`  
-(The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
-The checkbox and the small text field at the right should both be empty.  
+      In the [Config dialog](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc), go to the "External PDF to SVG conversion command" text field and insert  
+    `"C:\Program Files\Inkscape\bin\inkscape.exe" --export-type="svg" --pdf-poppler`  
+      (The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
+      The checkbox and the small text field at the right should both be empty.  
   
-    <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.gif">  
+      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.gif">  
   
 
 That's it. 
