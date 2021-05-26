@@ -14,7 +14,9 @@ In the [Config dialog](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#pa
 `"C:\Program Files\Inkscape\bin\inkscape.exe" --export-type="svg" --pdf-poppler`  
 (The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
 The checkbox and the small text field at the right should both be empty.  
-
+  
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.gif">  
+  
 Attention: The command above contains an "equal" sign. A bug in OLy prevented this from being read correctly from the config file.  
 Only the most recent **OLy version 1.1.2** can handle "equal" signs in config entries, so you have to update OLy if you want to call Inkscape as shown above.
 
