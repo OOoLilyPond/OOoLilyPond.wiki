@@ -3,10 +3,24 @@
 ---
 > **May 2021**
 
-### New Release: 1.1.2
+### Using Inkscape 1.1 for PDF to SVG conversion (Windows)
 
-Improvement:  
-During batch processing, there is a small window that displays the progress of the current operation. It also contains a button to abort batch processing.
+For Windows systems, a third-party PDF-to-SVG conversion tool is needed to use the [PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) file format.  
+Many people prefer to entirely rely on open source software... and instantly think about making [Inkscape](https://inkscape.org/) do that task.
+
+With older versions of Inkscape this did not seem to work. But now it looks like the **recent version Inkscape 1.1** does the trick. 
+
+In the [Config dialog](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc), go to the "External PDF to SVG conversion command" text field and insert  
+`"C:\Program Files\Inkscape\bin\inkscape.exe" --export-type="svg" --pdf-poppler`  
+(The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
+The checkbox and the small text field at the right should both be empty.  
+
+Attention: The command above contains an "equal" sign. A bug in OLy prevented this from being read correctly from the config file.  
+Only the most recent **OLy version 1.1.2** can handle "equal" signs in config entries, so you have to update OLy if you want to call Inkscape as shown above.
+
+### New OOoLilyPond Release: 1.1.2
+
+Bugfix: Config entries that contain an "equal" sign are now correctly read from config file.  
 
 
 ---
