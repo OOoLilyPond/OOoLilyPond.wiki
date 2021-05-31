@@ -1,7 +1,7 @@
 # +++ News +++
 
 ---
-> **May 2021**
+> **May 2021** 
 
 ### Using Inkscape 1.1 for PDF to SVG conversion (Windows)
 
