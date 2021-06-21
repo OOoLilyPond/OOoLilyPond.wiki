@@ -10,7 +10,8 @@ https://github.com/OOoLilyPond/OOoLilyPond/wiki#ooolilypond
 ###Changes to OOoLilyPond 1.1.2 since 1.1.1 (May 2021):
 
 
-* Bugfix: Config entries that contain an "equal" sign are now correctly read from config file.
+* Bugfix: Config entries that contain an "equal" sign are now correctly read from config file.  
+This allows using Inkscape for [PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) conversion.
 
 
 
