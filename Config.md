@@ -137,7 +137,10 @@ A detailed explanation can be found in [File formats: PDF to SVG](https://github
 
 Here you should specify the executable file of your LilyPond installation. With the "Select" button you can use a dialogue window from your OS to pick the right file. 
 
-For **Linux** and **Mac**, a simple `lilypond` without path should be sufficient.
+For **Linux**, a simple `lilypond` without path should be sufficient.
+
+On **MacOS**, you should enter: 
+`/Applications/LilyPond.app/Contents/Resources/bin/lilypond`
 
 On a **Windows** system, you need to specify `lilypond.exe` preceeded by its path (probably  
 `C:\Program Files (x86)\LilyPond` on 64-bit Windows or  
