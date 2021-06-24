@@ -35,8 +35,8 @@ Of course, you need to have LilyPond installed on your system. In the "LilyPond 
 <code>C:\Program Files\LilyPond</code> on 32-bit Windows systems).  
 In the subfolder <code>\usr\bin</code> you will find the executable file <code>lilypond.exe</code>. If you have installed LilyPond to a different location, enter it here. The "Select" button launches a dialogue that helps you to pick the right file.
 
-* For **MacOS**, the location should read: 
-`/Applications/LilyPond.app/Contents/Resources/bin/lilypond`
+* For **MacOS**, the location should read:  
+`/Applications/LilyPond.app/Contents/Resources/bin/lilypond`  
 (At the moment, OLy is not aware of running on a Mac, so you'll have to enter that location yourself.)
 
 * If you are working with **Linux**, relax and smile. Usually, you simply need to specify <code>lilypond</code> as command, without any path settings.
