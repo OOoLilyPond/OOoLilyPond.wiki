@@ -20,7 +20,8 @@ After restarting, LibreOffice will have a new "OLy" toolbar in Writer, Calc, Imp
 
 * By the way: Please make sure that you have [LilyPond](http://www.lilypond.org/) installed on your Computer. ;-)
 
-Congratulations - you are now ready for the next chapter: [Tutorial](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#tutorial).
+Congratulations - you are now ready for the next chapter: [Tutorial](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#tutorial).  
+There you will find a last adjustment to do in the configuration dialog.
 
 ## Recommended additional software
 
@@ -42,5 +43,5 @@ For better image quality, you can use the [*PDF to SVG* file format](https://git
 In short: 
 
 * Linux/Mac: Install `pdf2svg` via your package manager
-* Windows: http://blog.alivate.com.au/poppler-windows/
+* Windows: http://blog.alivate.com.au/poppler-windows/ or [Inkscape](https://inkscape.org/release/1.1/platforms/)
 
