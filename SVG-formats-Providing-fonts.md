@@ -2,7 +2,7 @@
 
 When using the `svg` or `svg [-dcrop]` format instead of the `png` format, it could happen to you that LilyPond's default text fonts appear to be replaced by <a id=footnote1source>different fonts</a>[\*<sup>1</sup>](#footnote1): 
 
-<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Fonts-01.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-Fonts-01-300x191.gif" alt="OLy02-Fonts-01" class="aligncenter size-medium wp-image-4762" width="300" height="191"></a>
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-Fonts-01.gif">
 
 To prevent that unwanted replacement, you need to have installed those three font families (each of them as regular, bold, italic and bold italic version):
 
