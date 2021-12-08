@@ -39,9 +39,8 @@ Also, don't forget to share any [include files](https://github.com/OOoLilyPond/O
 
 By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
 
-<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-png150-e1491491286329-300x254.gif" alt="OLy02 - png150" class="aligncenter size-medium wp-image-4732" width="300" height="254"></a>
-<a href="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526.gif"><img src="http://lilypondblog.org/wp-content/uploads/2017/04/OLy02-svg-e1491491229526-300x241.gif" alt="OLy02 - svg" class="aligncenter size-medium wp-image-4735" width="300" height="241"></a>
-
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.gif">
 
 This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required.  
 See [File formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#file-formats). 
