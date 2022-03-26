@@ -7,7 +7,7 @@ Complete documentation:
 https://github.com/OOoLilyPond/OOoLilyPond/wiki#ooolilypond
 
 # 1.1.2
-###Changes to OOoLilyPond 1.1.2 since 1.1.1 (May 2021):
+### Changes to OOoLilyPond 1.1.2 since 1.1.1 (May 2021):
 
 
 * Bugfix: Config entries that contain an "equal" sign are now correctly read from config file.  
