@@ -84,7 +84,8 @@ In OLy's Config dialogue, you need to specify the exact command line to be calle
 * **For Windows**, a suitable third-party tool has to be installed at your own risk.  
 At the moment, you have the choice between two options:
 
-  *  1.) **[PdfToCairo](http://blog.alivate.com.au/poppler-windows/)** is a lightweight solution, free but not open source. It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):  
+  *  1.) **[PdfToCairo](http://blog.alivate.com.au/poppler-windows/)** is a lightweight solution, free but not open source. File conversion works pretty fast.  
+It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):  
       
       Direct download: http://blog.alivate.com.au/wp-content/uploads/2018/10/poppler-0.68.0_x86.7z  
       There is no installation, you just unpack its contents to a location of your choice (for example `C:\Portable\`).  
@@ -100,7 +101,7 @@ At the moment, you have the choice between two options:
       In my case ("Klaus" is my user name) the resulting command line is:  
       `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg "C:\Users\Klaus\AppData\Local\Temp\OOoLilyPond.pdf"`
 
-  *  2.) **[Inkscape](https://inkscape.org/)** is a rather big download, but well-known and open source.  
+  *  2.) **[Inkscape](https://inkscape.org/)** is a rather big download and conversion takes more time than with PdfToCairo, but it's well-known and open source.  
       Maybe you already have it on your PC. If not, you can download it here:  
       https://inkscape.org/release/1.1/platforms/  
       You'll need Inkscape V. 1.1 (or later) and OLy V. 1.1.2 (or later).
@@ -153,7 +154,7 @@ Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that w
 ------
 
 <a id="footnote1">\*<sup>1)</sup></a>
-While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several months now and to me it performs allright. 
+While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several months now (since November 2019) and to me it performs allright. 
 
 Apparently it consists of the same two libraries (*poppler* and *cairo*) as pdf2svg, ported to windows. 
 
