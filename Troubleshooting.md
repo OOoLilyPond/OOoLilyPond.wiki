@@ -1,10 +1,10 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
->*[Starting OOoLilyPond fails with an error message](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
-*[OOoLilyPond objects created in Writer are not recognized in Draw or Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#ooolilypond-objects-created-in-writer-are-not-recognized-in-draw-or-impress)  
-*[Execution aborts with error message "Incorrect property value"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
-*[What if I get an error "There is no EPS/PNG/SVG output"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
+>* [Starting OOoLilyPond fails with an error message](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
+* [OOoLilyPond objects created in Writer are not recognized in Draw or Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#ooolilypond-objects-created-in-writer-are-not-recognized-in-draw-or-impress)  
+* [Execution aborts with error message "Incorrect property value"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
+* [What if I get an error "There is no EPS/PNG/SVG output"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
 
 If OOoLilyPond gives you any further headache, you can [open an issue](https://github.com/OOoLilyPond/OOoLilyPond/issues) here on GitHub, or you can write to  
 
