@@ -59,3 +59,19 @@ The affected Versions are
 * Draw and Impress: 6.1.0, 6,1,1, 6.1.2, 6.1.3 and 6.1.4
 
 ---
+
+### What if I get an error "There is no EPS/PNG/SVG output"?
+
+For further information about what has occured, you can read LilyPond's compiler messages by clicking the "Ly Output" button. 
+
+* Do you have severe errors in your LilyPond code that prevented successful compiling?
+You can also jump to the reported errors with the "arrow" buttons at the bottom left of the editor window.
+
+* Did you try to produce SVG output, and your template uses "lilypond-book-preamble.ly" (see above)? The preamble prevents the creation of a SVG file.
+
+* In SVG mode, if your "paper" size for the music snippet is too small, LilyPond will split up its output into multiple images named "OOoLilyPond-page-1.svg", "OOoLilyPond-page-2.svg" etc. Those are not recognized, hence the error message. 
+
+You can also specify "page-count = 1" to prevent the creation of multiple images. But if your paper size is to small, there's no image at all. 
+Check Ly output for messages like "**tried to space systems on a bad number of pages**" or "**number of pages is out of bounds**".
+
+---
