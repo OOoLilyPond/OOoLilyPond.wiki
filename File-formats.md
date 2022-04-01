@@ -45,8 +45,8 @@ only usable in LibreOffice (not in OpenOffice)
 
 `-`  limited image quality (bitmap format)  
 `+` works immediately, no further preparations required  
-`-` does not support inserting as separate images (system-by-system)  
 `+` usable in both LibreOffice and OpenOffice  
+inserting as separate images (system-by-system) requires OLy 1.1.5 (or later) and LilyPond 2.23.5 (or later)
 
 **[EPS](#eps)**
 
@@ -138,7 +138,7 @@ The **Resolution** for PNG images can be specified. The default value (300) shou
 
 However, PNG is not the best choice with regard to image quality: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats-bitmap-vs.-vector#file-formats-bitmap-vs-vector).
 
-Furthermore, PNG does not support the *"insert as separate images (system-by-system)"* option.
+To use PNG with the *"insert as separate images (system-by-system)"* option, you'll need OOoLilyPond 1.1.5 (or later) and LilyPond 2.23.5 (or later).
 
 ### **EPS**
 EPS is a vector format. However, there are several reasons why I would not recommend it for daily use:

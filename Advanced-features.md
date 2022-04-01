@@ -67,7 +67,8 @@ OLy inserts them and starts new paragraphs between them.
 * For this to work, the ["Anchor"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) setting must be "as character".
 * The ["Insert images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images) method should be set to "Direct".  
 Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice). (`lilypond-book-preamble.ly` only produces separate `eps` and `pdf` files.)
+* File format must be ["pdf to svg"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice).  
+As of OOoLilyPond 1.1.5, you can also use PNG format, but you need LilyPond 2.23.5 or later.
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/separate-images-checkbox-02.gif">
 
