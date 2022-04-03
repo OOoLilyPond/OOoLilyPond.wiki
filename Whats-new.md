@@ -1,4 +1,7 @@
-# V. 1.0.0 - What's new
+# V. 1.0.0 - What's new  
+
+This page lists all changes introduced with the major release 1.0.0  
+(All later additions can be found on the [News page](https://github.com/OOoLilyPond/OOoLilyPond/wiki/News#-news-).)
 
 >[Compatibility](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#compatibility)  
 [Two more "custom" input fields](https://github.com/ooolilypond/OOoLilyPond/wiki/Whats-new#two-more-custom-input-fields)  
