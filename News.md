@@ -1,6 +1,40 @@
 # +++ News +++
 
 ---
+> **April 2022**
+
+### Using LilyPond's current development versions
+
+OLy had a problem with LilyPond versions 2.23.5 and later: Automatic cropping via `\include "lilypond-book-preamble.ly"` did not work.  
+Those new versions need to be called with an additional command line option:  
+https://gitlab.com/lilypond/lilypond/-/issues/6235  
+This is now fixed with OLy 1.1.5
+As a side effect, "Insert as separate images" is now also possible with PNG images.
+
+### Correct LilyPond version reading
+
+As of v.2.23 LilyPond has a new behavior to output its version number.  
+Oly has been adapted to read it correctly.
+
+### default command for LilyPond executable on Mac
+
+OLy can now distinguish between running on a Mac and running on Linux.  
+When executed for the first time, it now can propose the right command for LilyPond executable as default value.  
+This simplifies installation on Macs.
+
+### PDF-to-SVG conversion only for needed files
+
+When "insert as separate images (system-by-system)" is active, PDF-to-SVG conversion only is executed for the images actually inserted.  
+Images that are not within the given range ("from" and "to" fields) will not be converted.  
+This might save time on image processing.
+
+### Download the latest version:
+
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5.oxt) |  [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5_for_Apache_OpenOffice.oxt) |
+
+---
 > **May 2021**
 
 ### Using Inkscape 1.1 for PDF to SVG conversion (Windows)
