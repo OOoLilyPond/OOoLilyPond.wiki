@@ -76,3 +76,12 @@ You can also specify "page-count = 1" to prevent the creation of multiple images
 Check Ly output for messages like "**tried to space systems on a bad number of pages**" or "**number of pages is out of bounds**".
 
 ---
+
+### No cropping, instead I get a whole-page image with large unused borders
+
+If you use the PNG, EPS or "PDF to SVG" file format, your template should contain  
+`\include "lilypond-book-preamble.ly"` (see "[Understanding Templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#preamble)")  
+
+Attention: LilyPond versions 2.23.5 and later [require OLy 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/wiki/News#using-lilyponds-current-development-versions) (or later).  
+  
+---
