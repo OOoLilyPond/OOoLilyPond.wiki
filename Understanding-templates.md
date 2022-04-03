@@ -59,7 +59,7 @@ Of course, the "Code" section must be in use. All other tag pairs can be omitted
 
 <a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>
 
-**If you want to paste ordinary code from existing `*.ly`files** into OLy, use the template `Direct to LilyPond`. It only consists of a "Code" tag pair and contains no "invisible" parts at all. But please keep in mind that the resulting graphic should be **smaller than your paper size**.
+**<a id=preamble>If</a> you want to paste ordinary code from existing `*.ly`files** into OLy, use the template `Direct to LilyPond`. It only consists of a "Code" tag pair and contains no "invisible" parts at all. But please keep in mind that the resulting graphic should be **smaller than your paper size**.
 
 There are two ways to achieve this: 
 
