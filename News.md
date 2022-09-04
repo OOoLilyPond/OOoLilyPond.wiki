@@ -1,6 +1,37 @@
 # +++ News +++
 
 ---
+> **September 2022**
+
+New (pre-)release:  
+OLy 1.1.6 is an (experimental) development version. Things can still change in the near future.
+
+### Easier way to use Vector images
+
+To get high quality vector images in LibreOffice, it was necessary to either  
+(1) use the "svg" format (which required installing some fonts and using dedicated templates without "lilypond-book-preamble.ly", hence the "separate images" option was not available) or  
+(2) use the "pdf to svg" format (which required an additional conversion software).  
+
+The newest LilyPond release 2.23.12 release can produce svg images **without all those restrictions**:  
+https://www.mail-archive.com/lilypond-user@gnu.org/msg151249.html  
+
+To use this new feature, just do the following:  
+* update LilyPond to 2.23.12 (or later)  
+* update OLy to 1.1.6 (or later)  
+* in the OLy config dialog, set "format" to "svg [cairo]".  
+
+### Insert default "OLy" image if no LilyPond output available
+
+If LilyPond cannot produce an image due to severe errors in the snippet code, a default "OLy" image is inserted into the document.  
+(In prior versions, no image was inserted and the snippet code was lost when the OLy editor window was closed.)
+
+### Download OLy 1.1.6:
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.6](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.6_beta/OOoLilyPond-1.1.6.oxt) |  [OOoLilyPond 1.1.6](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.6_beta/OOoLilyPond-1.1.6_for_Apache_OpenOffice.oxt) |
+
+
+---
 > **April 2022**
 
 ### Using LilyPond's current development versions
