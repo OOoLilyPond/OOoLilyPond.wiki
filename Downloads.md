@@ -7,17 +7,11 @@ All downloads including release notes can also be found on the [Release page](ht
 
 ## Download the latest version:
 
-Development version *(experimental!)*:  
 
 | for LibreOffice: | for OpenOffice: |
 | --- | --- |
-| [OOoLilyPond 1.1.6](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.6_beta/OOoLilyPond-1.1.6.oxt) |  [OOoLilyPond 1.1.6](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.6_beta/OOoLilyPond-1.1.6_for_Apache_OpenOffice.oxt) |
-
-**Regular version *(stable)*:**
-
-| for LibreOffice: | for OpenOffice: |
-| --- | --- |
-| [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5.oxt) |  [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5_for_Apache_OpenOffice.oxt) |
+| [OOoLilyPond 1.1.7](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.7/OOoLilyPond-1.1.7.oxt) |  [OOoLilyPond 1.1.7](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.7/OOoLilyPond-1.1.7_for_Apache_OpenOffice.oxt) |
+  
   
 ---
 
@@ -25,6 +19,7 @@ Development version *(experimental!)*:
 
 | for LibreOffice: | for OpenOffice: |
 | --- | --- |
+| [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5.oxt) |  [OOoLilyPond 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.5/OOoLilyPond-1.1.5_for_Apache_OpenOffice.oxt) |
 | [OOoLilyPond 1.1.4](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.4/OOoLilyPond-1.1.4.oxt) |  [OOoLilyPond 1.1.4](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.4/OOoLilyPond-1.1.4_for_Apache_OpenOffice.oxt) |
 | [OOoLilyPond 1.1.2](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.2/OOoLilyPond-1.1.2.oxt) |  [OOoLilyPond 1.1.2](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.2/OOoLilyPond-1.1.2_for_Apache_OpenOffice.oxt) |
 | [OOoLilyPond 1.1.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.1/OOoLilyPond-1.1.1.oxt) |  [OOoLilyPond 1.1.1](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.1/OOoLilyPond-1.1.1_for_Apache_OpenOffice.oxt) |
