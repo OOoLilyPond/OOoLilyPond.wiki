@@ -1,6 +1,23 @@
 # +++ News +++
 
 ---
+> **October 2022**
+
+New stable release: OLy 1.1.7 contains all new features from the development version 1.1.6  
+
+In addition, another problem is fixed:  
+  
+In some cases (pdf-to-svg format or svg [cairo] format and with the use of lilypond-book-preamble) LilyPond produces very small images (less than 1mm) that would be hard to discover in the document.  
+Now OLy even tries to recognize these and replace them by the default "OLy" image before inserting.
+
+### Download the latest version:
+
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.7](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.7/OOoLilyPond-1.1.7.oxt) |  [OOoLilyPond 1.1.7](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.7/OOoLilyPond-1.1.7_for_Apache_OpenOffice.oxt) |
+
+
+---
 > **September 2022**
 
 New (pre-)release:  
