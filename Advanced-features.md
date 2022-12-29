@@ -74,7 +74,7 @@ As of OOoLilyPond 1.1.5, you can also use PNG format, but you need LilyPond 2.23
 
 A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images.  
 In the Config dialogue, you can specify a default setting for Writer which will be applied to new snippets.  
-(Oly will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
+(OLy will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
 
