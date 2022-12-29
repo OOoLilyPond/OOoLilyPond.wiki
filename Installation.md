@@ -26,7 +26,7 @@ There you will find a last adjustment to do in the configuration dialog.
 ## Recommended additional software
 
 With some additional software from the net, you can further increase the possibilities that OLy offers you.  
-Here are two recommendations that you should not miss: 
+Here is a recommendation that you should not miss: 
 
 ### 1. Frescobaldi as external editor
 
@@ -36,8 +36,13 @@ Working gets much more comfortable by [using an external editor](https://github.
 * **Frescobaldi** is a taylor-made editor for working with LilyPond files: 
 https://frescobaldi.org/  (Download: https://frescobaldi.org/download)
 
-### 2. PDF to SVG conversion
+------
 
+| Update:  |  
+| ----- |
+| The folling recommendation "PDF to SVG conversion" is no more necessary if you have recent versions of **LilyPond** (**2.23.12** or newer) and **OLy** (**1.1.6** or newer). You can then use the new *svg [cairo]* format and won't need any conversion software. |
+
+### (2. PDF to SVG conversion)
 For better image quality, you can use the [*PDF to SVG* file format](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg). The description there explains what to do and where to find the software. 
 
 In short: 
