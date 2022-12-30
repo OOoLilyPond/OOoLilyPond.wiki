@@ -1,7 +1,9 @@
 ## File formats
 
+>[SVG [cairo]](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-cairo)  
 >[PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg)  
 [PNG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#png)  
+[SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop)  
 [SVG (dcrop)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop)  
 [EPS](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#eps)
 
@@ -12,11 +14,19 @@
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
 
-If you don't mind installing a small piece of additional software, I would recommend to choose the **[PDF to SVG](#pdf-to-svg)** format.
+I strongly recommend to choose the **[SVG [cairo]](#svg-cairo)** format.  
+Recent OLy versions (1.1.8 or newer) already have this as their default setting as long as you don't update from a previous installation.
 
-Currently, OLy supports the following formats: 
+**Currently, OLy supports the following formats: **
 
-**[PDF to SVG](#pdf-to-svg)** (recommended)
+**[SVG [cairo]](#svg-cairo)** (recommended)
+
+`+` good image quality (vector format)  
+`+` no dedicated templates, no additional fonts, no additional fonts required  
+`+` supports inserting as separate images (system-by-system)  
+requires LilyPond v. 2.23.12 (or newer) and OLy 1.1.6 (or newer)
+
+**[PDF to SVG](#pdf-to-svg)**  
 
 `+` good image quality (vector format)  
 `+` no dedicated templates and no additional fonts required  
@@ -55,12 +65,17 @@ inserting as separate images (system-by-system) requires OLy 1.1.5 (or later) an
 `+` supports inserting as separate images (system-by-system)  
 `-`  images are not displayed on screen and in PDF export (only in printout).  
 
+### **SVG [cairo]**
+
+As of version 2.23.12, LilyPond supports the *cairo* backend which can produce svg files ready for importing into LibreOffice/Open/Office.  
+You will need no special templates, no additional fonts, no additional software.  
+_Therefore, this is the file format I'd currently recommend to choose._
+
 ### **PDF to SVG**
 
 With this option selected, OLy will call LilyPond to produce a PDF file. 
 Unlike with the SVG option, this works with any template, no restrictions apply. 
 Also, no additional fonts have to be installed.  
-_Therefore, this is the file format I'd currently recommend to choose._
 
 However, as a second step, this PDF file has to be converted into an SVG file which then will be inserted into your LO document. 
 That means, you will have to install an additional conversion software.  
