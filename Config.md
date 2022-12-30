@@ -145,7 +145,10 @@ On **MacOS**, you should enter:
 On a **Windows** system, you need to specify `lilypond.exe` preceeded by its path (probably  
 `C:\Program Files (x86)\LilyPond` on 64-bit Windows or  
 `C:\Program Files\LilyPond` on 32-bit Windows systems).  
-From there, proceed to the sub-folder  `\usr\bin`.
+From there, proceed to the sub-folder  `\bin`. (For some older LilyPond versions, it might be <code>\usr\bin</code>)  
+**Attention:** As of LilyPond 2.23.5, there are no more installers. Instead, you have saved the entire LilyPond folder to a location of your choice. Specify that location here.  
+**Example:** Let's assume, you've downloaded a folder named `lilypond-2.24.0` and placed it inside `C:\Portable`, the correct path reads  
+`C:\Portable\lilypond-2.24.0\bin\lilypond.exe`.
 
 ### Ignore messages from LilyPond
 
