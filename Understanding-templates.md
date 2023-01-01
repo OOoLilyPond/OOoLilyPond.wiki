@@ -63,9 +63,11 @@ Of course, the "Code" section must be in use. All other tag pairs can be omitted
 
 There are two ways to achieve this: 
 
-1. (The complicated way) In your LilyPond code, set `paper-width` and `paper-height` to appropriate values manually.
+1. (The complicated way)  
+In your LilyPond code, set `paper-width` and `paper-height` to appropriate values manually.
 
-2. (The easier way) As in other templates, make use of <code>\include "lilypond-book-preamble.ly"</code>.
+2. (The easier way)  
+As in other templates, make use of <code>\include "lilypond-book-preamble.ly"</code>.
 
 Typical templates (the ones without `SVG` inside the file name) contain the line <code>\include "lilypond-book-preamble.ly"</code> which will make the compilation result in a cropped image. That means, any whitespace around the sheet music is automatically removed. 
 
@@ -88,8 +90,10 @@ You can have direct access to your template files by opening the template folder
 
 ## How to use tags
 
-When you create templates of your own, make sure you have a LilyPond file that compiles without errors. The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair  
-<code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>. If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1`, `Custom2`, `Custom3`  and `Custom4` tag pairs. 
+When you create templates of your own, make sure you have a LilyPond file that compiles without errors.  
+The part of your code that you want to be accessible through the big editor pane in the OLy window must be enclosed in the tag pair  
+<code>%{OOoLilyPond<b>Code</b>%}  ...  %{OOoLilyPond<b>End</b>%}</code>.  
+If you want to use the small text fields, do the same with the `LineWidth`, `StaffSize`, `Custom1`, `Custom2`, `Custom3`  and `Custom4` tag pairs. 
 
 The tags themselves don't disturb your Ly file because they are **block comments**, that means anything between the character sequence `%{` and `%}` is ignored by LilyPond upon compilation.
 
