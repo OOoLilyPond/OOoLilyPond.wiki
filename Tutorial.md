@@ -9,7 +9,7 @@ This page will guide you through your first steps with OLy.
 
 <h2>Launching for the first time</h2>
 
-Here we go: Create a new Writer document and click the OLy button. 
+Here we go: Create a new Writer document and **click the OLy button**. 
 
 ![OLy button](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-button-01.png)
 
@@ -18,7 +18,7 @@ Just click "OK" to close the message boxes. Next time they won't show up again.
 
 Also don't worry if one message box says that LilyPond could not be executed. Again, just click "OK". We'll fix that in a moment.
 
-Now you should see the OOoLilyPond Editor window.
+Now you should see the OOoLilyPond **Editor window**.
 
 ![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-03.gif)
 
@@ -26,9 +26,11 @@ First, let's open the configuration dialog by clicking the "Config" button at th
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-05.gif)
+![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-06.gif)
 
-Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, **you need to specify the executable file for LilyPond**. On startup, OLy has tried to guess its correct (default) location. If that didn't work, you already got an error message. In that case, you will have to correct it manually.
+Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, **you need to specify the executable file for LilyPond**. On startup, OLy has tried to guess its correct (default) location.  
+If that worked without problems, you can read what LilyPond version has been found above the "Select" button (as in the picture above).  
+If it didn't work, you already got an error message. In that case, you will have to correct it manually.
 
 * For a **Windows** system, you need to know the program folder (eventually  
 <code>C:\Program Files (x86)\LilyPond</code> on 64-bit Windows or  
@@ -48,33 +50,34 @@ If you have installed LilyPond to a different location, enter it here. The "Sele
 
 For the moment, all remaining settings can be left at their default values. In case you've messed up anything, there's also a "Reset to Default" button.
 
-At the right bottom, click "OK" to apply the settings and close the dialog. 
+At the right bottom, **click "OK" to apply the settings** and close the dialog. 
 
 (If this results in an error message "LilyPond cannot be executed", you should re-open the Config dialog by clicking the "Config" button again and make sure that "LilyPond Executable" provides the correct command.)
 
 <h2>How to work with OLy</h2>
 
-Now you are back in the main Editor window. It contains some sample code, so just click the "LilyPond" button at the bottom right.
+Now you are back in the main **Editor window**. It contains some sample code, so just **click the "LilyPond" button** at the bottom right.
 
-In the background, LilyPond is now translating the code into a <code>*.png</code> graphic file which will be inserted into Writer. The code itself is invisibly saved inside the document.
+In the background, LilyPond is now translating the code into a graphic file which will be inserted into Writer. The code itself is invisibly saved inside the document.
 
-After a few seconds, the editor window should disappear, and a newly created image should show up. (If you are running LilyPond for the very first time _or_ if you have installed or removed some fonts, it can take significantly longer because LilyPond has to rebuild a _font cache_. Just have a little patience, this only applies to the first time.)
+After a few seconds, the editor window should disappear, and a newly created image should show up.  
+(If you are running LilyPond for the very first time _or_ if you have installed or removed some fonts, it can take significantly longer because LilyPond has to rebuild a _font cache_. Just have a little patience, this only applies to the first time.)
 
-If you want to modify an existing OLy object, click on it to select it in Writer. Then, hit the "OLy" button.
+If you want to **modify an existing OLy object**, click on it to select it in Writer. Then, hit the "OLy" button.
 
 ![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.gif)
 
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
 
-To insert a new OLy object, just make sure that no existing object is selected when hitting the "OLy" button.
+**To insert a new OLy object**, just make sure that no existing object is selected when hitting the "OLy" button.
 
 In Writer and Calc, the OLy editor window offers you some "Anchor" and "Wrap" (Writer only) settings that determine how the resulting image will be placed into the page content. These are the same settings you probably know from Writer or Calc when formatting images inside a text document or spreadsheet.
 
 <h2>Templates</h2>
 
-In the Editor window, you might have noticed that you were not presented an entire LilyPond file, but only an excerpt of it. This is because OLy always works with a *template*. 
+In the Editor window, you might have noticed that you were not presented an entire LilyPond file, but **only an excerpt of it**. This is because OLy always works with a *template*. 
 
-The concept of templates is to show you only relevant parts of a LilyPond file while other parts that don't need to be changed will not be displayed. 
+The concept of templates is to **show you only relevant parts** of a LilyPond file while other parts that don't need to be changed will not be displayed. 
 
 Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
@@ -106,7 +109,7 @@ Below the code view, there is a dropdown field that lets you choose which templa
 
 Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get.  
 
-Just make sure you select templates *without* `SVG` in their name (usually you won't need them. They should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats). If you started with OLy 1.1.8 or later, you probably won't see them because they are "hidden" in a subfolder.)
+Just make sure you select templates *without* `SVG` in their name (usually you won't need them. They should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats). If you started with OLy 1.1.8 or later, you probably won't see them at all because they are "hidden" in a subfolder.)
 
 Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code - as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.

@@ -61,7 +61,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-03.gif)
+![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-04.gif)
 
 ### Include statement(s)
 
@@ -149,6 +149,10 @@ From there, proceed to the sub-folder  `\bin`. (For some older LilyPond versions
 **Attention:** As of LilyPond 2.23.5, there are no more installers. Instead, you have saved the entire LilyPond folder to a location of your choice. Specify that location here.  
 **Example:** Let's assume, you've downloaded a folder named `lilypond-2.24.0` and placed it inside `C:\Portable`, the correct path reads  
 `C:\Portable\lilypond-2.24.0\bin\lilypond.exe`.
+
+Every time you close the Config dialogue with the [OK] button, the version of your LilyPond executable is determined and remembered.  
+This version number is displayed here in the Config dialogue above the "Select" button. 
+
 
 ### Ignore messages from LilyPond
 

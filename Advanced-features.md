@@ -21,15 +21,15 @@ Here you can also specify where your text editor's executable file is located. Y
 
 If your snippets use [Include files](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#include-statements), it can be helpful to turn on the "[Temporary file in document folder](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#temporary-file-in-document-folder)" option. 
 
-Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is opened in the external editor you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
+Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is **opened in the external editor** you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
 ![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/external-editor-02.gif)
 
 As soon as editing is finished, save your changes (without changing the file name). You can now close your external editor.
 
-Back in OLy, hit the "Import from temp. file" button to load the updated file back into OLy. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to insert the graphic into your document.
+Back in OLy, hit the "Import from temp. file" button **to load the updated file back into OLy**. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to insert the graphic into your document.
 
-**A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>Custom 1</em>, <em>Custom 2</em>, <em>Custom 3</em> and <em>Custom 4</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
+**A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>"Custom ..." </em> and <em>"Option..."</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
 
 A very last word of caution: If you use a template that is modified or created by yourself, and you **share your Office document with other collaborators**, you have to share your template as well. 
 As an alternative, you can also [include your template in the document](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).  
@@ -62,7 +62,7 @@ As of OOoLilyPond 1.1.5, you can also use PNG format, but you need LilyPond 2.23
 
 A **checkbox in the OLy Editor window** lets you choose whether you want your snippet to be inserted as separate images.  
 In the Config dialogue, you can specify a **default setting for Writer** which will be applied to new snippets.  
-(OLy will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
+(OLy will not change this setting for existing snippets by itself. However, you can also change it during [batch processing](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#batch-processing).)
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
 
@@ -105,7 +105,7 @@ Alternatively, if you want to create a new snippet based on an existing one, you
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-button-01.png">
 
-Besides the "OLy" button, there is a new "Batch" button.  
+Besides the "OLy" button, there is a "Batch" button.  
 It opens a new dialogue that lets you specify search-and-replace expressions. 
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-left-03.png">
@@ -118,7 +118,7 @@ Once you hit the "Start" button, it will **iterate through all OLy objects in th
 In Calc, Impress and Draw, you can choose to search on all spreadsheets/slides/pages instead of the current one only. In Writer, the search always affects the entire document.
 
 
-* OLy reads the object and checks if it matches your search criteria (to have all objects processed, choose "no condition").  
+* OLy reads the object and **checks if it matches your search criteria** (to have all objects processed, choose "**no condition**").  
 You can specify in what field (Code, Line Width, Staff Size, ...) you want to search for a certain expression.  
 Hint: In the _Code_ field, it's also possible to search for comments, e.g.  
 `% first movement` or `% use smaller staff size` etc.
