@@ -1,5 +1,10 @@
 # SVG: Manual cropping
 
+| Advice: |
+| :--- |
+| This page is obsolete. The information here might only be interesting for you if you really need to use the "svg" format, which is no more necessary. As of OLy 1.1.6, it is recommended to use the new "**[svg [cairo]](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#screenshot)**" format which will make your life easier. |
+
+
 Standard templates in OLy make use of <code>include "lilypond-book-preamble.ly"</code>. This will <em>not</em> work with the <code>.svg</code> backend. Therefore, for every template there is a "[SVG]" version that works without <code>lilypond-book-preamble</code>. 
 
 That means, however, there's no automatic **cropping** (removing empty whitespace around the musical snippet).

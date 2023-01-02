@@ -7,9 +7,9 @@
 [SVG (dcrop)](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop)  
 [EPS](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#eps)
 
+<a id=screenshot> </a>
 
-
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-06.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.gif">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
@@ -146,7 +146,7 @@ The "**SVG**" format is the only one that has no automatic cropping, so it requi
 
 ### **PNG**
 
-This file format is used by default, because it works equally in LibreOffice and OpenOffice, on Windows, Linux or Mac. 
+Up to OLy 1.1.6, this file format was used by default, because it works equally in LibreOffice and OpenOffice, on Windows, Linux or Mac. 
 No additional steps have to be taken before using it. 
 
 The **Resolution** for PNG images can be specified. The default value (300) should be usable. Increasing this value will raise image quality, but also the file size.
@@ -169,7 +169,7 @@ Windows 10 has a built-in printer driver named _"Microsoft Print to PDF"_ that w
 ------
 
 <a id="footnote1">\*<sup>1)</sup></a>
-While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several months now (since November 2019) and to me it performs allright. 
+While I don't know if I should recommend a software I barely know, all I can say is, I've been using it for several years now (since November 2019) and to me it performs allright. 
 
 Apparently it consists of the same two libraries (*poppler* and *cairo*) as pdf2svg, ported to windows. 
 

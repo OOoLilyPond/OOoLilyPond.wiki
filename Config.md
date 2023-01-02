@@ -5,10 +5,10 @@ This dialogue window offers the settings to customize OLy to your needs.
 >[Default values for Writer / Calc / Impress / Draw](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#default-values-for-writer--calc--impress--draw)  
 [Appearance](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#appearance)  
 [Paths, executables etc.](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
-[Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#paths-executables-etc)  
+[Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)  
 [Buttons](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#buttons)
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-05.gif)
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-06.gif)
 
 ## Default values for Writer / Calc / Impress / Draw
 
@@ -160,7 +160,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-05.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-07.gif)
 
 This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 For PNG images, you can specify a resolution. For good results, this value should at least be 300.  
@@ -174,11 +174,14 @@ There is a dedicated page for this subject: [File formats](https://github.com/OO
 
 ### Restore Templates
 restores the original templates delivered with OLy.  
-Your current template files will be backed up in a subfolder, so nothing will be lost if you accidentally hit this button.  
-You can delete that subfolder if you don't need to keep it. 
+Your current template files will be backed up in a new folder, so nothing will be lost if you accidentally hit this button.  
+This new folder will be created at the same location and will be named according to the scheme  
+`Templates_YYYY-MM-DD_hh-mm-ss` indicating the actual date of its creation. 
+
+You can delete that folder if you don't need to keep it. 
 
 ### Restore Language files
-restores the original language files delivered with OLy. As above, current language files are backed up in a subfolder.
+restores the original language files delivered with OLy. As above, current language files are backed up in a new folder.
 
 ### Reset to Default
 Reset all controls in the configuration dialogue to their built-in default values.

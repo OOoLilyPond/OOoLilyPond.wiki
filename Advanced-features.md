@@ -35,18 +35,6 @@ A very last word of caution: If you use a template that is modified or created b
 As an alternative, you can also [include your template in the document](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).  
 Also, don't forget to share any [include files](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#include-statements) used by your snippet.
 
-## Other graphic file formats
-
-By default, OLy is pre-configured to produce PNG images, but there are more options for file formats. In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
-
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.gif">
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.gif">
-
-This wiki has a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required.  
-See [File formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#file-formats). 
-
-If you don't mind installing a small piece of additional software, **I would recommend to choose the [PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) format**.
-
 ## Insert as separate images (system-by-system)
 
 ### only in text documents (Writer)
@@ -64,16 +52,16 @@ However, there are some requirements:
 The preamble not only removes white borders but also produces separate image files.  
 Instead of one file `OOoLilyPond.*` you get multiple files `OOoLilyPond-1.*`, `OOoLilyPond-2.*` etc.  
 OLy inserts them and starts new paragraphs between them.
-* For this to work, the ["Anchor"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) setting must be "as character".
+* For this to work, the ["Anchor"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#anchor-and-wrap-options) setting must be "as character".
 * The ["Insert images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#insert-images) method should be set to "Direct".  
 Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to wrong positioning of objects.
-* File format must be ["pdf to svg"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (recommended, additional software required for Windows) or "eps" (not usable in LibreOffice).  
+* File format must be "svg [cairo]" (recommended) or ["pdf to svg"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (additional software required for Windows) or "eps" (not usable in LibreOffice).  
 As of OOoLilyPond 1.1.5, you can also use PNG format, but you need LilyPond 2.23.5 or later.
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/separate-images-checkbox-02.gif">
 
-A checkbox in the OLy Editor window lets you choose whether you want your snippet to be inserted as separate images.  
-In the Config dialogue, you can specify a default setting for Writer which will be applied to new snippets.  
+A **checkbox in the OLy Editor window** lets you choose whether you want your snippet to be inserted as separate images.  
+In the Config dialogue, you can specify a **default setting for Writer** which will be applied to new snippets.  
 (OLy will not change this setting for existing snippets by itself. However, you can also change it during batch processing.)
 
 The contents of the Editor fields (code, staff size, line width etc.) are stored in each of the images belonging to the snippet, so you won't lose anything if some of the images are erased. 
@@ -92,7 +80,7 @@ For better looking results, it can be helpful to use a paragraph style in LibreO
 
 **In <a id="selecting-images"> case </a> you only need a subset of the images** belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
-There is a better way to achieve this: Use the "from" and "to" fields to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
+There is a better way to achieve this: Use **the "from" and "to" fields** to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/from-to-02.gif">
 
@@ -123,7 +111,7 @@ It opens a new dialogue that lets you specify search-and-replace expressions.
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-left-03.png">
 
 This "Batch" function will not care about which objects are selected in the document.  
-Once you hit the "Start" button, it will iterate through all OLy objects in the document.  
+Once you hit the "Start" button, it will **iterate through all OLy objects in the document.**  
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-top-01.gif">
 
@@ -143,7 +131,7 @@ Hint: In the _Code_ field, it's also possible to search for comments, e.g.
 (You can also choose "No change". This can be useful if you only want objects to be re-compiled, e.g. after editing a template or an include file.)
 * Finally, LilyPond is called to create a new image which will replace the existing one. (Just like when clicking the "LilyPond" button in the OLy editor window)
 
-During batch compilation, ["anchor" and "wrap" settings](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#anchor-and-wrap-options) will not be changed. 
+During batch compilation, ["anchor" and "wrap" settings](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#anchor-and-wrap-options) will not be changed. 
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-01.gif">
 
@@ -154,9 +142,9 @@ You will find this backup in the same folder with a timestamp added to the file 
 For example, if your document is named `Test.odt` and a backup is created on March 7th 2020 at 15:55:02, the latter will be named  
 `Test_2020-03-07_15-55-02.odt`.
 
-* For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings.  
+* For ["Keep size & crop settings"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#keep-size--crop-settings), apart from _yes_ or _no_ you can choose to keep the object's current settings.  
 The same options also exist for 
-* ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#insert-as-separate-images-system-by-system) (Writer only) and  
+* ["Insert as separate images"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#insert-as-separate-images-system-by-system) (Writer only) and  
 * ["include template in OLy object"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#include-template-in-oly-object).
 
 The following settings will be applied as specified for the current document type in the OLy [config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):
@@ -177,4 +165,18 @@ As of OLy 1.1.1 there is a small window that displays the progress of the curren
 
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/abort-dialog-01.gif">
   
-  
+## Other graphic file formats
+
+As of version 1.1.8 (January 2023), OLy is pre-configured to use the **"svg [cairo]"** format by default (which requires LilyPond 2.23.12 or later).  
+This is the **graphic file format that I would recommend** everybody to use. 
+If you alreday do, there's nothing more to configure at this point. 
+
+As this is a new option, previous OLy versions had a different default format. If you have updated from a previous OLy version, you probably can replace your current graphic file format with the new "svg [cairo]" format. 
+
+See [File formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#file-formats) for how to adjust it.
+This is a dedicated page for all graphic file formats that can be used with OLy. Here you can find a detailed comparison with the advantages and disadvantages of each format, as well as a description of additional preparations that might be required. 
+
+In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
+
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.gif">

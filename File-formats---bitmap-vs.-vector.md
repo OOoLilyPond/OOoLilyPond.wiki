@@ -29,15 +29,21 @@ To keep up with that high quality, one would have to further increase png resolu
 
 LilyPond can produce various vector file formats: Apart from <code>.pdf</code>, certainly its most important format, also <code>.ps</code>, <code>.eps</code> and <code>.svg</code> are available. However, LibreOffice cannot handle all of them:
 
-<code>.eps</code> images can only be used in OpenOffice, with the further limitation that they are not visible on screen and in pdf output (at least, for Windows [there's a workaround](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#eps)). In LibreOffice, they cannot be used at all.
-Neither LibreOffice nor OpenOffice can import <code>.ps</code> files.
+<code>.eps</code> images can only be used in OpenOffice, with the further limitation that they are not visible on screen and in pdf output (at least, for Windows [there's a workaround](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#eps)). In LibreOffice, they cannot be used at all.
+Neither LibreOffice nor OpenOffice can import <code>.ps</code> files.  
+In short: `.eps` is not recommended, there are better options. 
 
-### Option 1: PDF to SVG
+### Option 1: SVG [cairo]
+This format is preferable to anything else.  
+It requires recent versions of **OLy** (**1.1.6** or later) and **LilyPond** (**2.23.12** or later), but apart from that, no further restrictions apply and no more preparations have to be done. 
+
+
+### Option 2: PDF to SVG
 OLy supports calling an external converter to transform LilyPond's <code>.pdf</code> output into an <code>.svg</code> file. The latter can be imported into LibreOffice and OpenOffice without further restrictions. If you don't mind installing such a third-party converter, this might be the preferred option. If you want to make use of it, choose "pdf to svg" as file format and continue reading here: [PDF to SVG](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg). 
 
 (<code>.pdf</code> images can be imported into LibreOffice, but currently (November 2019) they are hereby converted to bitmap previews - with the quality drawbacks explained above. That's why they should be converted to `.svg` files.)
 
-### Option 2: SVG
+### Option 3: SVG
 
 As another alternative, there are <code>.svg</code> files which are easily mastered by LibreOffice (not by OpenOffice). However, using this format with OLy requires two additional actions: Installing some fonts and using special templates. The SVG format is presented here: [SVG and SVG [dcrop]](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#svg-and-svg--dcrop).
 
