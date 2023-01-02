@@ -15,7 +15,7 @@ Also, OLy's built-in editor only has very limited capabilities. Working gets muc
 
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-06.gif)
+![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-07.gif)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
