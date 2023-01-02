@@ -1,6 +1,29 @@
 # +++ News +++
 
 ---
+> **January 2023**
+
+New release: OLy 1.1.8 
+
+In its Config dialogue, OLy now **displays the LilyPond version** for the specified executable. This can help to detect certain problems:  
+In some cases OLy needs to know the LilyPond version. For example, building the correct command line to call LilyPond is different as of Ly 2.23.5, the new "svg [cairo]" format can be used as of Ly 2.23.12.  
+
+Some further changes will make life easier **for new users who install OLy for the first time**:  
+
+- **Default graphic format is now svg [cairo]**.  
+(This assures best image quality without the need for further software installation.)
+- For most users, "SVG" and "SVG [-dcrop]" file formats should no more be necessary, so their dedicated templates will now be located in a subfolder by default.  
+Thus they won't clutter up the template list, but OLy still finds them if they are used by a document. 
+
+#### Download OLy 1.1.8:
+
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.8](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.8/OOoLilyPond-1.1.8.oxt) |  [OOoLilyPond 1.1.8](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.8/OOoLilyPond-1.1.8_for_Apache_OpenOffice.oxt) |
+
+
+----
+
 > **October 2022**
 
 New stable release: OLy 1.1.7 contains all new features from the development version 1.1.6  
