@@ -17,7 +17,7 @@ Each format has its specific advantages and disadvantages.
 I strongly recommend to choose the **[SVG [cairo]](#svg-cairo)** format.  
 Recent OLy versions (1.1.8 or newer) already have this as their default setting as long as you don't update from a previous installation.
 
-**Currently, OLy supports the following formats: **
+**Currently, OLy supports the following formats:**
 
 **[SVG [cairo]](#svg-cairo)** (recommended)
 
