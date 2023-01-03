@@ -105,10 +105,10 @@ These fields allow [specifying a first and last image number to be inserted](htt
 ## Buttons at the bottom
 ### < (left arrow)
 ### > (right arrow)
-When LilyPond reported errors during compilation, they are displayed at the bottom of the editor window.  
-The blinking cursor will be placed at the location where LilyPond has found an error. 
+When LilyPond reported errors during compilation, the editor window will remain open and display LilyPond's error messages at the bottom.   
+If possible, the blinking cursor will be placed at the location where LilyPond has found an error. 
 
-Use the left / right arrow buttons here to switch to the previous / next error.
+Use the arrow buttons `<` and `>` to switch to the previous / next error.
 
 ![editor-error-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-error-01.png)
 

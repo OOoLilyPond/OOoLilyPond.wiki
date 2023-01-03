@@ -71,7 +71,20 @@ The Editor window will show the code as it has been entered before. Here you can
 
 **To insert a new OLy object**, just make sure that no existing object is selected when hitting the "OLy" button.
 
-In Writer and Calc, the OLy editor window offers you some "Anchor" and "Wrap" (Writer only) settings that determine how the resulting image will be placed into the page content. These are the same settings you probably know from Writer or Calc when formatting images inside a text document or spreadsheet.
+In Writer and Calc, the OLy editor window offers you some "Anchor" and "Wrap" (Writer only) settings that determine how the resulting image will be placed into the page content. These are the same settings you probably know from Writer or Calc when formatting images inside a text document or spreadsheet.  
+
+**When LilyPond reported errors during compilation**, the editor window will remain open and display LilyPond's error messages at the bottom.   
+If possible, the blinking cursor will be placed at the location where LilyPond has found an error. 
+
+Use the arrow buttons `<` and `>` to switch to the previous / next error.
+
+![editor-error-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-error-01.png)
+
+Some errors can even prevent LilyPond from producing any image at all. In that case, a default "OLy" picture is inserted instead.  
+
+![default-image-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/default-image-01.gif)  
+
+If you have closed the editor window, you can select this replacement image and launch OLy again. Now you can correct the error... hopefully.  ;-)
 
 <h2>Templates</h2>
 
