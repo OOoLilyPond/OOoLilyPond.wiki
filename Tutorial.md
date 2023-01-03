@@ -82,7 +82,7 @@ Use the arrow buttons `<` and `>` to switch to the previous / next error.
 
 Some errors can even prevent LilyPond from producing any image at all. In that case, a default "OLy" picture is inserted instead.  
 
-![default-image-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/default-image-01.gif)  
+![default-image-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/default-image-02.gif)  
 
 If you have closed the editor window, you can select this replacement image and launch OLy again. Now you can correct the error... hopefully.  ;-)
 
