@@ -58,7 +58,7 @@ At the right bottom, **click "OK" to apply the settings** and close the dialog.
 
 Now you are back in the main **Editor window**. It contains some sample code, so just **click the "LilyPond" button** at the bottom right.
 
-In the background, LilyPond is now translating the code into a graphic file which will be inserted into Writer. The code itself is invisibly saved inside the document.
+In the background, LilyPond is now translating the code into a graphic file which will be inserted into Writer. The code itself is invisibly attached to the image and saved inside the document.
 
 After a few seconds, the editor window should disappear, and a newly created image should show up.  
 (If you are running LilyPond for the very first time _or_ if you have installed or removed some fonts, it can take significantly longer because LilyPond has to rebuild a _font cache_. Just have a little patience, this only applies to the first time.)
@@ -92,7 +92,7 @@ In the Editor window, you might have noticed that you were not presented an enti
 
 The concept of templates is to **show you only relevant parts** of a LilyPond file while other parts that don't need to be changed will not be displayed. 
 
-Let's have a look at an example: The snippet you just created is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
+Let's have a look at an example: The snippet shown above is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
 <a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-template-05.svg">
