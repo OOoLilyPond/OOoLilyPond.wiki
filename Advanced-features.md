@@ -21,13 +21,13 @@ Here you can also specify where your text editor's executable file is located. Y
 
 If your snippets use [Include files](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#include-statements), it can be helpful to turn on the "[Temporary file in document folder](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#temporary-file-in-document-folder)" option. 
 
-Back in the main OLy window, another button might be useful: "Open as temp. file in Ext. Editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is **opened in the external editor** you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
+Back in the main OLy window, another button might be useful: "Open as temp. file in ext. editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is **opened in the external editor** you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
 ![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/external-editor-02.gif)
 
 As soon as editing is finished, save your changes (without changing the file name). You can now close your external editor.
 
-Back in OLy, hit the "Import from temp. file" button **to load the updated file back into OLy**. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to insert the graphic into your document.
+Back in OLy, hit the "Import from temp. file" button **to load the updated file back into OLy**. In the text fields you will recognize the changes you have applied. Hit the "LilyPond" button to generate the graphic and insert it into your document.
 
 **A word of caution:** Only changes to the <em>Code,</em> <em>Line Width</em>, <em>Staff Size</em>, <em>"Custom ..." </em> and <em>"Option..."</em> fields are recognized. Changes to the "invisible" parts of the template are ignored! If you intend to modify those sections as well, you need to create a new template.
 
