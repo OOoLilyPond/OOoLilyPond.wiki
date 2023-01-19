@@ -22,7 +22,16 @@ Now you should see the OOoLilyPond **Editor window**.
 
 ![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-03.gif)
 
+By the way: OLy's Editor window does not have a "**Cancel**" or "**Abort**" button.  
+In case you want to close the Editor without doing / saving / changing anything, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.  
+![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.gif)  
+
+That being said, for now the Editor window should remain open.  
+If you already closed it, just click the "OLy" button again. 
+
 First, let's open the configuration dialog by clicking the "Config" button at the bottom.
+
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.gif)
 
 A new window will pop up:
 
@@ -52,7 +61,11 @@ For the moment, all remaining settings can be left at their default values. In c
 
 At the right bottom, **click "OK" to apply the settings** and close the dialog. 
 
-(If this results in an error message "LilyPond cannot be executed", you should re-open the Config dialog by clicking the "Config" button again and make sure that "LilyPond Executable" provides the correct command.)
+(If this results in an error message "LilyPond cannot be executed", you should re-open the Config dialog by clicking the "Config" button again and make sure that "LilyPond Executable" provides the correct command.)  
+  
+P.S.: Just like the Editor window above, the Config dialogue has not "**Cancel**" button. To discard your changes, click the top right "x" or hit the `Esc` button.  
+  
+![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.gif)  
 
 <h2>How to work with OLy</h2>
 

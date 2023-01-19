@@ -8,7 +8,14 @@ This dialogue window offers the settings to customize OLy to your needs.
 [Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)  
 [Buttons](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#buttons)
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-06.gif)
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-06.gif)  
+  
+### Cancel / Abort
+
+OLy's Config dialogue does not have a "Cancel" or "Abort" button.  
+In case you want to close the window without saving your settings, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.
+
+![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.gif)
 
 ## Default values for Writer / Calc / Impress / Draw
 
@@ -178,14 +185,15 @@ There is a dedicated page for this subject: [File formats](https://github.com/OO
 
 ### Restore Templates
 restores the original templates delivered with OLy.  
-Your current template files will be backed up in a new folder, so nothing will be lost if you accidentally hit this button.  
+(Attention, this takes place immediately, not just after clicking "OK".)  
+Your current template files will be **backed up** in a new folder, so nothing will be lost if you accidentally hit this button.  
 This new folder will be created at the same location and will be named according to the scheme  
 `Templates_YYYY-MM-DD_hh-mm-ss` indicating the actual date of its creation. 
 
 You can delete that folder if you don't need to keep it. 
 
 ### Restore Language files
-restores the original language files delivered with OLy. As above, current language files are backed up in a new folder.
+restores the original language files delivered with OLy. As above, this happens immediately, and current language files are backed up in a new folder.
 
 ### Reset to Default
 Reset all controls in the configuration dialogue to their built-in default values.

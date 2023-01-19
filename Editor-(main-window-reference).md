@@ -1,11 +1,18 @@
 # Editor (main window reference)
 
+### Cancel / Abort
+
+OLy's Editor window does not have a "Cancel" or "Abort" button.  
+In case you want to close the Editor without doing / saving / changing anything, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.
+
+![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.gif)
+
 ### Text editor
 
 The white editor pane at the top offers a simple text editor. 
 
 When editing an existing snippet, you will find its current LilyPond code here.  
-When creating a new snippet, the editor will contain some default code from the [template](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#template) you've chosen. 
+When creating a new snippet, the editor will contain some default code from the [template](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#template) you've chosen. 
 
 ![editor-top-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-top-02.gif)
 
