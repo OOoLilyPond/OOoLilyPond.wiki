@@ -182,10 +182,10 @@ With *Option 3* set to `False`, you will get
 The captions for option checkboxes can be customized in the same way as for the input fields described above:
 
 <pre id="document">
-% <b>%{OOoLilyPondOption1Label%}</b>Bar numbers<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption1Label%}</b>Stems<b>%{OOoLilyPondEnd%}</b>
 % <b>%{OOoLilyPondOption2Label%}</b>Bars<b>%{OOoLilyPondEnd%}</b>
 % <b>%{OOoLilyPondOption3Label%}</b>Time sig.<b>%{OOoLilyPondEnd%}</b>
-% <b>%{OOoLilyPondOption4Label%}</b>Stems<b>%{OOoLilyPondEnd%}</b>
+% <b>%{OOoLilyPondOption4Label%}</b>Bar numbers<b>%{OOoLilyPondEnd%}</b>
 </pre>
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
