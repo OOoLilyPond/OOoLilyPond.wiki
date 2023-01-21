@@ -63,7 +63,7 @@ At the right bottom, **click "OK" to apply the settings** and close the dialog.
 
 (If this results in an error message "LilyPond cannot be executed", you should re-open the Config dialog by clicking the "Config" button again and make sure that "LilyPond Executable" provides the correct command.)  
   
-P.S.: Just like the Editor window above, the Config dialogue has not "**Cancel**" button. To discard your changes, click the top right "x" or hit the `Esc` button.  
+P.S.: Just like the Editor window above, the Config dialogue has no "**Cancel**" button. To discard your changes, click the top right "x" or hit the `Esc` button.  
   
 ![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.gif)  
 
