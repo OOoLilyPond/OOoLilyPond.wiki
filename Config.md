@@ -44,7 +44,7 @@ Only if you have an old version of OpenOffice (prior to 3.4.1) it might be neces
 
 ### Keep size & crop settings
 
-Choose if [this option in the OLy editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-(main-window-reference)#keep-size--crop-settings) will be turned on or off by default.
+Choose if [this option in the OLy editor](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#keep-size--crop-settings) will be turned on or off by default.
 
 
 ## Appearance
