@@ -4,6 +4,7 @@
 | :--- |
 |    |
 | This page is obsolete. The information here might only be interesting for you if you really need to use the "svg" or "svg [-dcrop]" format, which is no more necessary. As of OLy 1.1.6, it is recommended to use the new "**[svg [cairo]](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#screenshot)**" format which will make your life easier. |
+|    |
 
 * If you have updated your templates during the installation of **OLy 1.0.0 or later** (with the "Restore templates" button) or this OLy version was the first you have ever installed, you can leave this page because there is nothing more to prepare.
 
