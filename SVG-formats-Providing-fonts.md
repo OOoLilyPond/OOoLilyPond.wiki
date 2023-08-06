@@ -2,7 +2,9 @@
 
 | Advice: |
 | :--- |
+|    |
 | This page is obsolete. The information here might only be interesting for you if you really need to use the "svg" or "svg [-dcrop]" format, which is no more necessary. As of OLy 1.1.6, it is recommended to use the new "**[svg [cairo]](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#screenshot)**" format which will make your life easier. |
+|    |
 
 When using the `svg` or `svg [-dcrop]` format instead of the `png` format, it could happen to you that LilyPond's default text fonts appear to be replaced by <a id=footnote1source>different fonts</a>[\*<sup>1</sup>](#footnote1): 
 
