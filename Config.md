@@ -8,7 +8,7 @@ This dialogue window offers the settings to customize OLy to your needs.
 [Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)  
 [Buttons](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#buttons)
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-06.gif)  
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-07.gif)  
   
 ### Cancel / Abort
 
@@ -171,11 +171,13 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-07.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.gif)
 
-This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
-For PNG images, you can specify a resolution. For good results, this value should at least be 300.  
-You also have an option to get transparent pixels instead of opaque white pixels in PNG images.
+* **Format**: This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
+* For PNG images, you can specify a **Resolution**. For good results, this value should at least be 300.  
+* **Transparent background**: You also have an option to get transparent pixels instead of opaque white pixels in PNG images.  
+* For SVG files, OLy can **Add missing "pt" unit**s. Activating this option can help if SVG images are too small compared to those that use a different file format.  
+(For details see [https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats) )
   
 There is a dedicated page for this subject: [File formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#file-formats).
 

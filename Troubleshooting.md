@@ -1,17 +1,38 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
->* [LilyPond raises "fatal error: compiled without CAIRO_BACKEND"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#lilypond-raises-fatal-error-compiled-without-cairo_backend)
->* [Starting OOoLilyPond fails with an error message "BASIC runtime error..."](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
+>* [SVG images are **too small** in comparison to other image formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats)
+>* [LilyPond raises "**fatal error: compiled without CAIRO_BACKEND**"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#lilypond-raises-fatal-error-compiled-without-cairo_backend)
+>* [Starting OOoLilyPond fails with an error message "**BASIC runtime error...**"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
 >* [OOoLilyPond objects created in Writer are not recognized in Draw or Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#ooolilypond-objects-created-in-writer-are-not-recognized-in-draw-or-impress)  
->* [Execution aborts with error message "Incorrect property value"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
->* [What if I get an error "There is no EPS/PNG/SVG output"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
+>* [Execution aborts with error message "**Incorrect property value**"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
+>* [What if I get an error "**There is no EPS/PNG/SVG output**"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
 >* [No cropping, instead I get a whole-page image with large unused borders](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#no-cropping-instead-i-get-a-whole-page-image-with-large-unused-borders)
 
 If OOoLilyPond gives you any further headache, you can [open an issue](https://github.com/OOoLilyPond/OOoLilyPond/issues) here on GitHub, or you can write to  
 
 <a id="envelope">![a](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-a.png)</a>![b](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-f.png)
+  
 
+---
+
+### SVG images are too small in comparison to other image formats
+  
+In certain cases it can happen that the images produced by LilyPond are too small compared to those that use a different file format:
+
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.gif)
+  
+To be precise, this might happen if the images are created using the *Cairo* library...   
+The problem is described in detail here:  
+[https://github.com/OOoLilyPond/OOoLilyPond/issues/10](https://github.com/OOoLilyPond/OOoLilyPond/issues/10)  
+The problem is caused by a missing "pt" unit inside the SVG file in its *width* and *height* statement.  
+
+At the moment (December 2023) it has only been observed on Linux systems, but in the future, Windows and Mac users might be affected as well.  
+  
+**Solution:** OLy offers an option to check SVG files for the presence of a "pt" unit and add it, if necessary.  
+It can be activated in the [Config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):  
+
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.gif)  
 
 ---
 

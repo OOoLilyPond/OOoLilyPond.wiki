@@ -70,6 +70,9 @@ inserting as separate images (system-by-system) requires OLy 1.1.5 (or later) an
 As of version 2.23.12, LilyPond supports the *cairo* backend which can produce svg files ready for importing into LibreOffice/Open/Office.  
 You will need no special templates, no additional fonts, no additional software.  
 _Therefore, this is the file format I'd currently recommend to choose._  
+
+Activating the *Add missing "pt" unit" option can help if **SVG images** are **too small** compared to those that use a different file format.  
+(For details see [https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats) )
   
 **Note to Linux users:** Maybe your Distribution still has LilyPond built without the Cairo backend.  
 In this case, you can manually download the binaries you need. For details, see  
