@@ -1,7 +1,8 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
->* [Starting OOoLilyPond fails with an error message](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
+>* [LilyPond raises "fatal error: compiled without CAIRO_BACKEND"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#lilypond-raises-fatal-error-compiled-without-cairo_backend)
+>* [Starting OOoLilyPond fails with an error message "BASIC runtime error..."](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
 >* [OOoLilyPond objects created in Writer are not recognized in Draw or Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#ooolilypond-objects-created-in-writer-are-not-recognized-in-draw-or-impress)  
 >* [Execution aborts with error message "Incorrect property value"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
 >* [What if I get an error "There is no EPS/PNG/SVG output"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
@@ -12,6 +13,14 @@ If OOoLilyPond gives you any further headache, you can [open an issue](https://g
 <a id="envelope">![a](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-a.png)</a>![b](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-f.png)
 
 
+---
+
+### LilyPond raises "fatal error: compiled without CAIRO_BACKEND"
+
+This can happen to Linux users. Maybe your Distribution still has LilyPond built without the Cairo backend.  
+In this case, you can manually download the binaries you need. For details, see  
+[https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html](https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html)  
+  
 ---
 
 ### Starting OOoLilyPond fails with an error message
