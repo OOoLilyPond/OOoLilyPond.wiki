@@ -1,6 +1,7 @@
 # Installation
 
-The most recent OLy version can always be found at the top of the <a href="https://github.com/OOoLilyPond/OOoLilyPond/wiki/Downloads#downloads">Download</a> page. (You can also look at the [Releases](https://github.com/OOoLilyPond/OOoLilyPond/releases) page.)
+The most recent OLy version can always be found at the top of the <a href="https://github.com/OOoLilyPond/OOoLilyPond/wiki/Downloads#downloads">Download</a> page. (You can also look at the [Releases](https://github.com/OOoLilyPond/OOoLilyPond/releases) page.)  
+The file you need to download has a name like `OOoLilyPond-1.X.X.oxt`.
 
 In LibreOffice, 
 
