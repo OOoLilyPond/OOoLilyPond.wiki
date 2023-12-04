@@ -1,6 +1,6 @@
 # Tutorial
 
-This page will guide you through your first steps with OLy.
+Once you have done all [Installation](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Installation#installation) steps, this page will guide you through your first steps with OLy.
 
 >[Launching for the first time](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#launching-for-the-first-time)  
 [How to work with OLy](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Tutorial#how-to-work-with-oly)  
@@ -135,7 +135,7 @@ Below the code view, there is a dropdown field that lets you choose which templa
 
 Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get.  
 
-Just make sure you select templates *without* `SVG` in their name (usually you won't need them. They should only be used if you've switched to a SVG format, see [Advanced features - Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats). If you started with OLy 1.1.8 or later, you probably won't see them at all because they are "hidden" in a subfolder.)
+Just make sure you select templates *without* `SVG` in their name (usually you won't need them. They should only be used if you've switched to certain SVG formats, see [Advanced features - Other graphic file formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Advanced-features#other-graphic-file-formats). If you started with OLy 1.1.8 or later, you probably won't see them at all because they are "hidden" in a subfolder.)
 
 Of course, different templates have different default code in their <em>Code</em> sections.
 When switching the template, the code field always will update to the corresponding default code - as long as you haven't made any edits yet. However, this will not happen automatically if you already made any changes. To have your current code replaced anyway, click the "Default Code" checkbox.

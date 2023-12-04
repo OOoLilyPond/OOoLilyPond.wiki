@@ -1,20 +1,57 @@
 # Troubleshooting
 Here are some known problems and their solutions.
 
->* [Starting OOoLilyPond fails with an error message](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#starting-ooolilypond-fails-with-an-error-message)  
->* [OOoLilyPond objects created in Writer are not recognized in Draw or Impress](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#ooolilypond-objects-created-in-writer-are-not-recognized-in-draw-or-impress)  
->* [Execution aborts with error message "Incorrect property value"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#execution-aborts-with-error-message-incorrect-property-value)  
->* [What if I get an error "There is no EPS/PNG/SVG output"?](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#what-if-i-get-an-error-there-is-no-epspngsvg-output)
->* [No cropping, instead I get a whole-page image with large unused borders](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#no-cropping-instead-i-get-a-whole-page-image-with-large-unused-borders)
+>* [SVG images are **too small** in comparison to other image formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats)  
+>* [No cropping, instead I get a **whole-page image** with **large unused borders**](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#no-cropping-instead-i-get-a-whole-page-image-with-large-unused-borders)
+ 
+
+Error messages: 
+>* [*"**BASIC runtime error. An exception occurred...**"* when starting OOoLilyPond](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#basic-runtime-error-an-exception-occurred-when-starting-ooolilypond)  
+>* [*"**fatal error: compiled without CAIRO_BACKEND**"* when clicking LilyPond button](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#fatal-error-compiled-without-cairo_backend-when-clicking-lilypond-button)
+>* [*"**Incorrect property value**"*, execution-aborts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#incorrect-property-value-execution-aborts)  
+>* [*"**Please correct the language file or choose another one**"*](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#please-correct-the-language-file-or-choose-another-one)
+>* [*"**The selected object is not an OLy object**"*](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#the-selected-object-is-not-an-oly-object)
+>* [*"**There is no EPS/PNG/SVG output**"*, execution aborts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#there-is-no-epspngsvg-output-execution-aborts)
 
 If OOoLilyPond gives you any further headache, you can [open an issue](https://github.com/OOoLilyPond/OOoLilyPond/issues) here on GitHub, or you can write to  
 
 <a id="envelope">![a](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-a.png)</a>![b](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-b.png)![c](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-c.png)![d](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-d.png)![e](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-e.png)![f](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/score-f.png)
-
+  
 
 ---
 
-### Starting OOoLilyPond fails with an error message
+### SVG images are too small in comparison to other image formats
+  
+In certain cases it can happen that the images produced by LilyPond are too small compared to those that use a different file format:
+
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.gif)
+  
+To be precise, this might happen if the images are created using the *Cairo* library...   
+The problem is described in detail here:  
+[https://github.com/OOoLilyPond/OOoLilyPond/issues/10](https://github.com/OOoLilyPond/OOoLilyPond/issues/10)  
+The problem is caused by a missing "pt" unit inside the SVG file in its *width* and *height* statement.  
+
+At the moment (December 2023) it has only been observed on Linux systems, but in the future, Windows and Mac users might be affected as well.  
+  
+**Solution:** OLy offers an option to check SVG files for the presence of a "pt" unit and add it, if necessary.  
+It can be activated in the [Config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):  
+
+![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.gif)  
+
+---
+
+### No cropping, instead I get a whole-page image with large unused borders
+
+If you use the PNG, EPS or "PDF to SVG" file format, your template should contain  
+`\include "lilypond-book-preamble.ly"` (see "[Understanding Templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#preamble)")  
+
+Attention: LilyPond versions 2.23.5 and later [require OLy 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/wiki/News#using-lilyponds-current-development-versions) (or later).  
+  
+---
+
+### *"BASIC runtime error. An exception occurred"...* when starting OOoLilyPond  
+
+**Starting OOoLilyPond fails with an error message:**  
 
 > **BASIC runtime error.  
 > An exception occurred   
@@ -34,7 +71,42 @@ Other customizations in your LO installation might remain untouched by that. But
    
 ---
 
-### OOoLilyPond objects created in Writer are not recognized in Draw or Impress
+### *"fatal error: compiled without CAIRO_BACKEND"* when clicking LilyPond button
+
+This can happen to Linux users. Maybe your Distribution still has LilyPond built without the Cairo backend.  
+In this case, you can manually download the binaries you need. For details, see  
+[https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html](https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html)  
+  
+---
+
+### *"Incorrect property value"*, execution aborts
+
+This happens due to a [bug in LibreOffice 6.1.0 to 6.1.4](http://document-foundation-mail-archive.969070.n3.nabble.com/API-CHANGE-dropping-string-properties-which-use-vnd-sun-star-GraphicObject-URL-tp4235349p4247610.html).  
+In newer versions, the problem should be gone.
+
+The affected Versions are  
+* Writer: 6.1.0 and 6.1.1
+* Draw and Impress: 6.1.0, 6,1,1, 6.1.2, 6.1.3 and 6.1.4
+
+---
+
+### *"Please correct the language file or choose another one"*...  
+
+Your language files contain entries that OLy does not understand, e.g.:
+
+![language-error-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/language-error-01.gif)  
+  
+This can happen if you go back to a privious version of OLy.  
+Probably your language files contain translations for new features that your older version does not know.  
+  
+**Solution:** Open the [Config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue), there click the ["Restore language files"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#restore-language-files) button.  
+This should fix the problem.
+
+---
+
+### *"The selected object is not an OLy object"*  
+
+**OOoLilyPond objects created in Writer are not recognized in Draw or Impress**
 
 **If you copy-paste an OOoLilyPond object from a Writer document to a Draw/Impress document, the object is no more recognized as OOoLilyPond object (*"The selected object is not an OLy object"*) and can no more be edited.**
 
@@ -51,18 +123,7 @@ Now you can set the [insert method](https://github.com/OOoLilyPond/OOoLilyPond/w
 
 ---
 
-### Execution aborts with error message "Incorrect property value"
-
-This happens due to a [bug in LibreOffice 6.1.0 to 6.1.4](http://document-foundation-mail-archive.969070.n3.nabble.com/API-CHANGE-dropping-string-properties-which-use-vnd-sun-star-GraphicObject-URL-tp4235349p4247610.html).  
-In newer versions, the problem should be gone.
-
-The affected Versions are  
-* Writer: 6.1.0 and 6.1.1
-* Draw and Impress: 6.1.0, 6,1,1, 6.1.2, 6.1.3 and 6.1.4
-
----
-
-### What if I get an error "There is no EPS/PNG/SVG output"?
+### *"There is no EPS/PNG/SVG output"*, execution aborts
 
 For further information about what has occured, you can read LilyPond's compiler messages by clicking the "Ly Output" button. 
 
@@ -78,11 +139,3 @@ Check Ly output for messages like "**tried to space systems on a bad number of p
 
 ---
 
-### No cropping, instead I get a whole-page image with large unused borders
-
-If you use the PNG, EPS or "PDF to SVG" file format, your template should contain  
-`\include "lilypond-book-preamble.ly"` (see "[Understanding Templates](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Understanding-templates#preamble)")  
-
-Attention: LilyPond versions 2.23.5 and later [require OLy 1.1.5](https://github.com/OOoLilyPond/OOoLilyPond/wiki/News#using-lilyponds-current-development-versions) (or later).  
-  
----

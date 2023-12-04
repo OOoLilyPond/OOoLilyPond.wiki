@@ -36,7 +36,7 @@ requires LilyPond v. 2.23.12 (or newer) and OLy 1.1.6 (or newer)
 **[SVG [-dcrop]](#svg-and-svg--dcrop)**
 
 `+` good image quality (vector format)  
-`-` requires dedicated templates  
+`-` (requires dedicated templates for LY versions prior to 2.23)  
 `-` requires installing additional fonts  
 `-` does not support inserting as separate images (system-by-system)  
 only usable in LibreOffice (not in OpenOffice)  
@@ -45,7 +45,7 @@ requires LilyPond v. 2.19 (or newer)
 **[SVG](#svg-and-svg--dcrop)**
 
 `+` good image quality (vector format)  
-`-` requires dedicated templates  
+`-` (requires dedicated templates for LY versions prior to 2.23)  
 `-` requires installing additional fonts  
 `-` no automatic cropping (must be done manually)  
 `-` does not support inserting as separate images (system-by-system)  
@@ -69,7 +69,14 @@ inserting as separate images (system-by-system) requires OLy 1.1.5 (or later) an
 
 As of version 2.23.12, LilyPond supports the *cairo* backend which can produce svg files ready for importing into LibreOffice/Open/Office.  
 You will need no special templates, no additional fonts, no additional software.  
-_Therefore, this is the file format I'd currently recommend to choose._
+_Therefore, this is the file format I'd currently recommend to choose._  
+
+Activating the *Add missing "pt" unit" option can help if **SVG images** are **too small** compared to those that use a different file format.  
+(For details see [https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#svg-images-are-too-small-in-comparison-to-other-image-formats) )
+  
+**Note to Linux users:** Maybe your Distribution still has LilyPond built without the Cairo backend.  
+In this case, you can manually download the binaries you need. For details, see  
+[https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html](https://www.mail-archive.com/lilypond-user@gnu.org/msg156646.html)
 
 ### **PDF to SVG**
 
@@ -131,11 +138,14 @@ It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):
 
 That's it. 
 
-### **SVG** and **SVG [-dcrop]**
-There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond). 
+### **SVG** and **SVG [-dcrop]**  
+This format is more or less deprecated. As of LilyPond 2.23.12, it's better to use the [SVG [cairo]](#svg-cairo) format.
 
-* SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].
+There are two different ways to use the SVG file format. It is only supported by LibreOffice (and not by OpenOffice. The latter cannot import SVG files produced by LilyPond when using the "SVG" or "SVG [-dcrop]" format). 
+
 * probably you have to install some fonts, for detailed instructions see [SVG formats: Providing fonts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/SVG-formats-Providing-fonts#svg-formats-providing-fonts)
+* For older LilyPond versions, SVG format requires templates marked [SVG] in their name, SVG [-dcrop] format requires templates marked [SVG -dcrop].  
+As of LilyPond 2.23.12 (maybe even earlier), this is no more necessary. For details see [https://www.mail-archive.com/lilypond-user@gnu.org/msg151289.html](https://www.mail-archive.com/lilypond-user@gnu.org/msg151289.html)
 
 The "**SVG [-dcrop]**" format might be the recommended option for you if you don't want to install additional conversion software (which would be necessary for using "PDF to SVG", see below.)  
 Attention, this requires LilyPond V. 2.19 or newer. Older LilyPond versions up to 2.18 didn't yet know the `-dcrop` parameter.
