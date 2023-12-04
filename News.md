@@ -15,6 +15,9 @@ and **add "pt" as unit if necessary**.
 To activate this feature, open the config dialogue and 
 activate the 'add missing "pt" unit' checkbox.  
 
+![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.gif)  
+
+
 This release includes some changes to the language files. So, after updating to 1.1.9, please open the config dialog and click the "Restore language files" button. 
 (Your current language files will be backed up in a new folder. If you like, you can delete that backup folder.)
 
