@@ -3,7 +3,7 @@
 ---
 > **December 2023**
 
-New release: OLy 1.1.9 
+### New release: OLy 1.1.9 
 
 in some cases, **SVG images** produced by LilyPond (via Cairo library) are **incorrectly  scaled**.  
 This happens if their height and width statement does not contain any unit. 
