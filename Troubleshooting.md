@@ -8,7 +8,7 @@ Here are some known problems and their solutions.
 Error messages: 
 >* [*"**BASIC runtime error. An exception occurred...**"* when starting OOoLilyPond](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#basic-runtime-error-an-exception-occurred-when-starting-ooolilypond)  
 >* [*"**fatal error: compiled without CAIRO_BACKEND**"* when clicking LilyPond button](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#fatal-error-compiled-without-cairo_backend-when-clicking-lilypond-button)
->* [*"**Incorrect property value**"*, execution-aborts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#incorrect-property-value-execution-aborts)  
+>* [*"**Incorrect property value**"*, execution aborts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#incorrect-property-value-execution-aborts)  
 >* [*"**Please correct the language file or choose another one**"*](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#please-correct-the-language-file-or-choose-another-one)
 >* [*"**The selected object is not an OLy object**"*](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#the-selected-object-is-not-an-oly-object)
 >* [*"**There is no EPS/PNG/SVG output**"*, execution aborts](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Troubleshooting#there-is-no-epspngsvg-output-execution-aborts)
