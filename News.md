@@ -9,6 +9,8 @@ in some cases, **SVG images** produced by LilyPond (via Cairo library) are **inc
 This happens if their height and width statement does not contain any unit. 
 For details see: 
 https://github.com/OOoLilyPond/OOoLilyPond/issues/10
+
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.gif)
     
 OLy now offers an option to **pre-scan SVG files** before importing 
 and **add "pt" as unit if necessary**.   
