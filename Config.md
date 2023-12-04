@@ -8,7 +8,13 @@ This dialogue window offers the settings to customize OLy to your needs.
 [Formats](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#format)  
 [Buttons](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#buttons)
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-07.gif)  
+The config dialogue can be opened from the main window by clicking the "Config" button...   
+
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.gif)
+
+...and looks like this: 
+
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-07.gif)   
   
 ### Cancel / Abort
 
