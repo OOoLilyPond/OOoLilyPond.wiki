@@ -35,7 +35,7 @@ First, let's open the configuration dialog by clicking the "Config" button at th
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-06.gif)
+![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-07.gif)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, **you need to specify the executable file for LilyPond**. On startup, OLy has tried to guess its correct (default) location.  
 If that worked without problems, you can read what LilyPond version has been found above the "Select" button (as in the picture above).  
