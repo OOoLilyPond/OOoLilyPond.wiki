@@ -1,6 +1,28 @@
 # +++ News +++
 
 ---
+> **March 2024**
+
+### New release: OLy 1.1.10
+
+This is mainly a bugfix release.  
+ 
+When using the **'add missing "pt" unit for svg'** feature introduced with OLy 1.1.9, certain svg files larger than 32767 bytes 
+could cause OLy to abort with an **"Overflow" runtime error.**  
+This bug is fixed now. 
+
+In addition, the svg file is only re-written if a "pt" unit had to be added.  
+If nothing has been changed, there are no more unnecessary write operations.
+  
+#### Download OLy 1.1.10:
+
+
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.10/OOoLilyPond-1.1.10.oxt) |  [OOoLilyPond 1.1.10](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.10/OOoLilyPond-1.1.10_for_Apache_OpenOffice.oxt) |
+
+
+---
 > **December 2023**
 
 ### New release: OLy 1.1.9 
