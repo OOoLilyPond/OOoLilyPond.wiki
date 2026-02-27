@@ -80,7 +80,12 @@ If you want to **modify an existing OLy object**, click on it to select it in Wr
 
 ![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.gif)
 
-The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one.
+The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one. 
+ 
+**As of OLy 1.1.11**, there is an alternative way to edit an existing OLy object: 
+right-click on it, and in the context menu that shows up now, click on the "OOoLilyPond" entry at the top. 
+
+![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.gif)
 
 **To insert a new OLy object**, just make sure that no existing object is selected when hitting the "OLy" button.
 

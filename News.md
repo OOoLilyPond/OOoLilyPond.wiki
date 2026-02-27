@@ -1,6 +1,30 @@
 # +++ News +++
 
 ---
+> **February 2026**
+
+### New release: OLy 1.1.11
+
+This releas offers an alternative way to edit an existing OLy object: 
+When right-clicking on an OLy object, the context menu now contains an "OOoLilyPond" entry which launches the extension. 
+
+![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.gif)
+
+This can be used as an alternative to (first) selecting the object and 
+    (second) clicking the OLy button. 
+
+Thanks a lot to J. M. Zambon for this contribution! 
+
+  
+#### Download OLy 1.1.11:
+
+
+| for LibreOffice: | for OpenOffice: |
+| --- | --- |
+| [OOoLilyPond 1.1.11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.11/OOoLilyPond-1.1.11.oxt) |  [OOoLilyPond 1.1.11](https://github.com/OOoLilyPond/OOoLilyPond/releases/download/v1.1.11/OOoLilyPond-1.1.11_for_Apache_OpenOffice.oxt) |
+
+
+---
 > **March 2024**
 
 ### New release: OLy 1.1.10
