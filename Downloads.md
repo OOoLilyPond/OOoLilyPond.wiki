@@ -1,6 +1,6 @@
 # Downloads
 
-OOoLilyPond is developed and tested on LibreOffice.  
+OOoLilyPond is developed and tested on LibreOffice.   
 For OpenOffice, there are special versions. 
 The only difference is the method of automatic toolbar creation during the installation of the extension (provided in `Addons.xcu`). The extension code in both files is the same.  
 All downloads including release notes can also be found on the [Release page](https://github.com/OOoLilyPond/OOoLilyPond/releases).
