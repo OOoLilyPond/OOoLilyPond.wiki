@@ -8,7 +8,7 @@
 This releas offers an alternative way to edit an existing OLy object: 
 When right-clicking on an OLy object, the context menu now contains an "OOoLilyPond" entry which launches the extension. 
 
-![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.gif)
+![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.png)
 
 This can be used as an alternative to (first) selecting the object and 
     (second) clicking the OLy button. 
@@ -56,14 +56,14 @@ This happens if their height and width statement does not contain any unit.
 For details see: 
 https://github.com/OOoLilyPond/OOoLilyPond/issues/10
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.png)
     
 OLy now offers an option to **pre-scan SVG files** before importing 
 and **add "pt" as unit if necessary**.   
 To activate this feature, open the config dialogue and 
 activate the 'add missing "pt" unit' checkbox.  
 
-![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.gif)  
+![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.png)  
 
 
 This release includes some changes to the language files. So, after updating to 1.1.9, please open the config dialog and click the "Restore language files" button. 
@@ -196,7 +196,7 @@ In the [Config dialog](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#pa
 (The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
 The checkbox and the small text field at the right should both be empty.  
   
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.gif">  
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.png">  
   
 Attention: The command above contains an "equal" sign. A bug in OLy prevented this from being read correctly from the config file.  
 Only the most recent **OLy version 1.1.2** can handle "equal" signs in config entries, so you have to update OLy if you want to call Inkscape as shown above.
