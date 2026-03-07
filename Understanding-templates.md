@@ -57,7 +57,7 @@ When you hit the "LilyPond" button, OLy inserts the contents of the editor field
 
 Of course, the "Code" section must be in use. All other tag pairs can be omitted if you don't need them. The example above does not use the "Custom2" to "Custom4" tag pairs. Then those field appear greyed out in the Editor window: 
 
-<a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>
+<a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-01.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.png" alt="oly-fields-01" width="509" height="439" /></a>
 
 **<a id=preamble>If</a> you want to paste ordinary code from existing `*.ly`files** into OLy, use the template `Direct to LilyPond`. It only consists of a "Code" tag pair and contains no "invisible" parts at all. But please keep in mind that the resulting graphic should be **smaller than your paper size**.
 
@@ -80,7 +80,7 @@ Typical templates (the ones without `SVG` inside the file name) contain the line
 
 The "Edit" button  will open a new dialog where you can edit the current template. Optionally, you can save it under a new file name.
 
-![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-editor-02.gif)
+![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-editor-02.png)
 
 Be careful: Changing an existing template will affect **all** OLy objects that are based on it. Therefore it might be preferrable to choose a new name. 
 
@@ -107,13 +107,13 @@ Therefore, no matter if your templates use the <code><b>#!</b>OOoLilyPond...<b>!
 
 ## Input fields can be turned to checkboxes
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-field-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-field-02.png">
 
 The six input fields _Line Width_, _Staff Size_, _Custom 1_, _Custom 2_, _Custom 3_ and _Custom 4_ will change from text input fields to checkboxes if they are filled with a boolean value (`##t` or `##f`) AND if the current template intends to use a boolean value there. This can be helpful for usages like  
 `ragged-right = %{OOoLilyPondCustom2%}##t%{OOoLilyPondEnd%}`  
 which can now be treated like this:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-checkbox-04.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-checkbox-04.png">
 
 As setting the staff size in LilyPond requires a scheme command, the *Staff Size* field uses scheme block comments `#!` and `!#`. Therefore, when turned into a checkbox, it also produces the scheme versions of boolean values: `#t` and `#f`.
 
@@ -122,12 +122,12 @@ As setting the staff size in LilyPond requires a scheme command, the *Staff Size
 ## Customizing captions for input fields
 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-fields-unlabeled-04.gif"> 
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-fields-unlabeled-04.png"> 
 
 The captions of the four input fields can be customized inside the template using the new `OOoLilyPond...Label` command. For example, to change the "Custom 1" caption into "Transpose:", put the following line into the template code:  
 <code>% <b>%{OOoLilyPondCustom1Label%}</b>Transpose:<b>%{OOoLilyPondEnd%}</b></code>
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-fields-labeled-03.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/custom-fields-labeled-03.png">
 
 Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" to "Custom4" fields:
 
@@ -148,7 +148,7 @@ Similar tag pairs also exist for the "LineWidth", "StaffSize" and "Custom2" to "
 
 ## "Option" checkboxes
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/options-unlabeled-03.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/options-unlabeled-03.png">
 
 In addition to the input fields, there are four checkboxes that produce the boolean values `True` or `False`.
 Those values can **"switch" sections of code on or off**. For example, any code between the two tags `%{OOoLilyPondOption3True%}` and `%{OOoLilyPondEnd%}` will stay visible to LilyPond if *Option 3* is `True`. It will be commented out using block comments `%{` and `%}` if *Option 3* is `False`. Therefore it must not contain any further block comment signs.
@@ -190,7 +190,7 @@ The captions for option checkboxes can be customized in the same way as for the 
 
 Again, don't forget the comment sign `%` at the beginning of the line. 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/options-labeled-05.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/options-labeled-05.png">
 
 A similar mechanism is used for providing a default value in the template:
 
@@ -210,20 +210,20 @@ Versions up to 0.5.12 don't know those new "Option" tags. They will ignore the t
 
 It's also possible to include a template inside the OLy object (the config dialogue offers you a checkbox to switch on this feature).
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/include-template-checkbox-03.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/include-template-checkbox-03.png">
 
 If you send your document to someone else, now you don't have to worry about missing templates.
 
 To save an included template as `*.ly` file again, click the "Edit" button at the template section of the OLy Editor window. The template editor opens and shows the content of the template. Here you can modify it and save it under the default name or a new name. 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-included-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-included-02.png">
 
 Below the "Template" field, OLy will indicate if the template is found in a location other than the template folder, i.e. a subfolder or the containing LO document's folder or included in the OLy object.  
 There is also a hint if no template with the given name is found.
 
 If you have old templates that you don't actively use anymore, but which might still be needed for older documents, you can put them in an subfolder of your regular template folder. They won't be shown in the template list of the editor window, but OLy will still find them if an object needs them.
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-subfolder-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-subfolder-02.png">
 
 When an OLy object is opened for editing, OLy will look for a template with a matching name in the following order: 
 
