@@ -6,7 +6,7 @@ OLy allows you to choose between different [file formats](https://github.com/OOo
 
 PNG files are easy to handle, but being a bitmap format, they don't offer the best image quality:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.gif">  
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.png">  
   
 Bitmap images have a certain resolution given in dpi (dots per inch). The above picture is an excerpt of a 150dpi <code>.png</code> file that shows a simple <code>{bes'4}</code> at a staff size of 20 (LilyPond's default value).
 When magnified like this, the quality drawbacks are obvious.
@@ -14,16 +14,16 @@ When magnified like this, the quality drawbacks are obvious.
 In its <em>config</em> dialog, OLy lets you specify a resolution for <code>.png</code> files.
 Increasing the image resolution will also increase its quality. By default, a value of 300dpi is used, which will make the same excerpt look like this:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png300.gif"> 
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png300.png"> 
 
 Modern printers have a resolution of at least 600dpi. Therefore, this would be the minimal value to get usable print results:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png600.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png600.png">
 
 But still you can see that it is a rastered image. The transitions from black to white look somewhat blurred.
 Better quality can be achieved with vector file formats. They use polygons and curves to describe the outline of every object contained in the file. Therefore they provide perfectly sharp edges at any level of magnification:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.png">
 
 To keep up with that high quality, one would have to further increase png resolution, which, however, would make the file size explode. The tiny examples above had 2248 bytes (150dpi), 4395 bytes (300dpi) and 9076 bytes (600dpi) as their file sizes, whereas the <code>.svg</code> version had 3568 bytes: Only the worst of the above <code>.png</code> files was smaller.
 
