@@ -20,22 +20,22 @@ Also don't worry if one message box says that LilyPond could not be executed. Ag
 
 Now you should see the OOoLilyPond **Editor window**.
 
-![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-03.gif)
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-03.png)
 
 By the way: OLy's Editor window does not have a "**Cancel**" or "**Abort**" button.  
 In case you want to close the Editor without doing / saving / changing anything, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.  
-![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.gif)  
+![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.png)  
 
 That being said, for now the Editor window should remain open.  
 If you already closed it, just click the "OLy" button again. 
 
 First, let's open the configuration dialog by clicking the "Config" button at the bottom.
 
-![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.gif)
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.png)
 
 A new window will pop up:
 
-![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-07.gif)
+![Config basic](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-basic-07.png)
 
 Of course, you need to have LilyPond installed on your system. In the "LilyPond Executable" field, **you need to specify the executable file for LilyPond**. On startup, OLy has tried to guess its correct (default) location.  
 If that worked without problems, you can read what LilyPond version has been found above the "Select" button (as in the picture above).  
@@ -65,7 +65,7 @@ At the right bottom, **click "OK" to apply the settings** and close the dialog.
   
 P.S.: Just like the Editor window above, the Config dialogue has no "**Cancel**" button. To discard your changes, click the top right "x" or hit the `Esc` button.  
   
-![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.gif)  
+![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.png)  
 
 <h2>How to work with OLy</h2>
 
@@ -78,14 +78,14 @@ After a few seconds, the editor window should disappear, and a newly created ima
 
 If you want to **modify an existing OLy object**, click on it to select it in Writer. Then, hit the "OLy" button.
 
-![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.gif)
+![editor object](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-object-03.png)
 
 The Editor window will show the code as it has been entered before. Here you can modify it, e.g. change some pitches (there's also no need to keep the comments) and click the "LilyPond" button again. OLy will generate a new image and replace the old one. 
  
 **As of OLy 1.1.11**, there is an alternative way to edit an existing OLy object: 
 right-click on it, and in the context menu that shows up now, click on the "OOoLilyPond" entry at the top. 
 
-![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.gif)
+![context-menu-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/context-menu-01.png)
 
 **To insert a new OLy object**, just make sure that no existing object is selected when hitting the "OLy" button.
 
@@ -100,7 +100,7 @@ Use the arrow buttons `<` and `>` to switch to the previous / next error.
 
 Some errors can even prevent LilyPond from producing any image at all. In that case, a default "OLy" picture is inserted instead.  
 
-![default-image-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/default-image-02.gif)  
+![default-image-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/default-image-02.png)  
 
 If you have closed the editor window, you can select this replacement image and launch OLy again. Now you can correct the error... hopefully.  ;-)
 
@@ -112,7 +112,7 @@ The concept of templates is to **show you only relevant parts** of a LilyPond fi
 
 Let's have a look at an example: The snippet shown above is based on the template <code>Default.ly</code>. The editor window and the template content look (more or less) like this:
 
-<a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.gif" alt="oly-fields-01" width="509" height="439" /></a>  
+<a href="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.png"><img class="aligncenter size-full wp-image-4673" src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-fields-02.png" alt="oly-fields-01" width="509" height="439" /></a>  
 <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/oly-template-05.svg">
 
 In the Editor window, there are seven text fields: the big "Code" area on top, and six additional small fields named "Line Width", "Staff Size", "Custom 1", "Custom 2", "Custom 3" and "Custom 4" by default. They contain the template parts that are enclosed by <em>tags</em>, i.e. preceeded by  
@@ -136,7 +136,7 @@ If you want to paste ordinary code from existing `*.ly`files into OLy, use the t
 
 Below the code view, there is a dropdown field that lets you choose which template to use:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-dropdown-03.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-dropdown-03.png">
 
 Now you can select another template, compile (i.e. hit the "LilyPond" button) and see what you'll get.  
 
