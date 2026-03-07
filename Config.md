@@ -10,18 +10,18 @@ This dialogue window offers the settings to customize OLy to your needs.
 
 The config dialogue can be opened from the main window by clicking the "Config" button...   
 
-![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.gif)
+![Editor two-buttons](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-two-buttons-04.png)
 
 ...and looks like this: 
 
-![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-07.gif)   
+![config-default-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-07.png)   
   
 ### Cancel / Abort
 
 OLy's Config dialogue does not have a "Cancel" or "Abort" button.  
 In case you want to close the window without saving your settings, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.
 
-![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.gif)
+![config-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-closing-01.png)
 
 ## Default values for Writer / Calc / Impress / Draw
 
@@ -29,7 +29,7 @@ Here you can set the default values for OLy.
 There are independent settings for Writer, Calc, Impress and for Draw.  
 Click on the Tab-like buttons to select for which document type you want to change your defaults.
 
-![config-default-values-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-values-04.gif)
+![config-default-values-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-default-values-04.png)
 
 ### Template
 Choose the template that will be pre-selected when creating a new OLy object. 
@@ -74,7 +74,7 @@ Unfortunately, LibreOffice does not offer a dialogue to comfortably choose fonts
 
 ## Paths, executables etc.
 
-![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-04.gif)
+![config-paths-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-paths-04.png)
 
 ### Include statement(s)
 
@@ -177,7 +177,7 @@ Only if no image could be created at all, this will be indicated by an error mes
 
 ## Format
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.png)
 
 * **Format**: This dropdown box lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 * For PNG images, you can specify a **Resolution**. For good results, this value should at least be 300.  
@@ -189,7 +189,7 @@ There is a dedicated page for this subject: [File formats](https://github.com/OO
 
 ## Buttons
 
-![config-buttons-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-buttons-02.gif)
+![config-buttons-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-buttons-02.png)
 
 ### Restore Templates
 restores the original templates delivered with OLy.  
