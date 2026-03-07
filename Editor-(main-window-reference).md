@@ -5,7 +5,7 @@
 OLy's Editor window does not have a "Cancel" or "Abort" button.  
 In case you want to close the Editor without doing / saving / changing anything, you can click the standard window control "x" at the top right corner - or simply hit the `Esc` button on your keyboard.
 
-![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.gif)
+![editor-closing](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-closing-01.png)
 
 ### Text editor
 
@@ -14,7 +14,7 @@ The white editor pane at the top offers a simple text editor.
 When editing an existing snippet, you will find its current LilyPond code here.  
 When creating a new snippet, the editor will contain some default code from the [template](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#template) you've chosen. 
 
-![editor-top-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-top-02.gif)
+![editor-top-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-top-02.png)
 
 ### Default Code
 This checkbox shows if the editor still shows the unchanged default code from the selected template. The mark is removed once you apply any change to the code.  
@@ -30,7 +30,7 @@ re-imports the contents of the same file back into OLy's editor.
 
 ------
 
-![editor-right-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-right-02.gif)
+![editor-right-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-right-02.png)
 
 ### Template
 This dropdown box lets you choose a template on which your snippet will be based. 
@@ -84,7 +84,7 @@ In your office document, you should now see the musical snippet you've just crea
 ------
 
 
-![editor-left-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-left-02.gif)
+![editor-left-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/editor-left-02.png)
 
 ## "Anchor" and "Wrap" options
 (only for Writer and Calc documents)
