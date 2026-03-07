@@ -9,7 +9,7 @@
 
 <a id=screenshot> </a>
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/format-dropdown-08.png">
 
 The *Format* dropdown box on the Config dialogue lets you choose which graphic file format OLy will use to insert musical snippets into your document.  
 Each format has its specific advantages and disadvantages. 
@@ -117,7 +117,7 @@ It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):
       `"C:\Portable\poppler-0.68.0\bin\pdftocairo.exe" -svg`.  
       The checkbox should not be activated, the second edit field must be empty.  
   
-      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.gif">  
+      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-02.png">  
   
       As above, OLy inserts the PDF file name including its path.  
       In my case ("Klaus" is my user name) the resulting command line is:  
@@ -133,7 +133,7 @@ It can be found <a id=footnote1source>here</a>[\*<sup>1</sup>](#footnote1):
       (The path to `inkscape.exe` might need to be adapted if you haven't installed it at the default location.)  
       The checkbox and the small text field at the right should both be empty.  
   
-      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.gif">  
+      <img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/pdf2svg-windows-03.png">  
   
 
 That's it. 
