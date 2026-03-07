@@ -24,7 +24,7 @@ If OOoLilyPond gives you any further headache, you can [open an issue](https://g
   
 In certain cases it can happen that the images produced by LilyPond are too small compared to those that use a different file format:
 
-![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.gif)
+![format-dropdown-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/issue-10-01.png)
   
 To be precise, this might happen if the images are created using the *Cairo* library...   
 The problem is described in detail here:  
@@ -36,7 +36,7 @@ At the moment (December 2023) it has only been observed on Linux systems, but in
 **Solution:** OLy offers an option to check SVG files for the presence of a "pt" unit and add it, if necessary.  
 It can be activated in the [Config dialogue](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Config#configuration-dialogue):  
 
-![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.gif)  
+![config-pt-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/config-pt-01.png)  
 
 ---
 
@@ -94,7 +94,7 @@ The affected Versions are
 
 Your language files contain entries that OLy does not understand, e.g.:
 
-![language-error-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/language-error-01.gif)  
+![language-error-01](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/language-error-01.png)  
   
 This can happen if you go back to a privious version of OLy.  
 Probably your language files contain translations for new features that your older version does not know.  
