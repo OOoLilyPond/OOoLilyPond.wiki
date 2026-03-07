@@ -15,7 +15,7 @@ Also, OLy's built-in editor only has very limited capabilities. Working gets muc
 
 The path to the template files can be found (and changed) in the configuration dialog. 
 
-![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-07.gif)
+![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/template-path-07.png)
 
 Here you can also specify where your text editor's executable file is located. You can use any text editor like Mousepad, Notepad etc., but if you don't yet know <a href="http://frescobaldi.org/">Frescobaldi</a>, you really should give it a try.
 
@@ -23,7 +23,7 @@ If your snippets use [Include files](https://github.com/OOoLilyPond/OOoLilyPond/
 
 Back in the main OLy window, another button might be useful: "Open as temp. file in ext. editor". It saves the <em>entire</em> snippet into a temporary <code>*.ly</code> file - not only the contents of the "Code" field, but including the other fields and the "invisible" parts between them. This file is **opened in the external editor** you've specified before. If you use an IDE like Frescobaldi, you can instantly preview your changes.
 
-![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/external-editor-02.gif)
+![external editor](https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/external-editor-02.png)
 
 As soon as editing is finished, save your changes (without changing the file name). You can now close your external editor.
 
@@ -58,7 +58,7 @@ Inserting "via Clipboard" combined with inserting paragraphs sometimes leads to 
 * File format must be "svg [cairo]" (recommended) or ["pdf to svg"](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats#pdf-to-svg) (additional software required for Windows) or "eps" (not usable in LibreOffice).  
 As of OOoLilyPond 1.1.5, you can also use PNG format, but you need LilyPond 2.23.5 or later.
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/separate-images-checkbox-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/separate-images-checkbox-02.png">
 
 A **checkbox in the OLy Editor window** lets you choose whether you want your snippet to be inserted as separate images.  
 In the Config dialogue, you can specify a **default setting for Writer** which will be applied to new snippets.  
@@ -75,14 +75,14 @@ For better looking results, it can be helpful to use a paragraph style in LibreO
 * After compiling, OLy will search for all images belonging to the snippet (except for the one you selected) and erase them (as well as the line breaks between them). 
 * Then the currently selected image (i.e. the last remaining one) is replaced by the newly created images (with new line breaks in between). 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/erase-siblings-04.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/erase-siblings-04.png">
 
 
 **In <a id="selecting-images"> case </a> you only need a subset of the images** belonging to your snippet, you can simply erase the ones you don't want to keep. But once your snippet gets re-compiled, all of the images will be back again.
 
 There is a better way to achieve this: Use **the "from" and "to" fields** to specify a first and a last image number, and OLy will only insert the images belonging to the specified range. 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/from-to-02.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/from-to-02.png">
 
 To quickly **find out the image number of an existing image**, just select it and launch OLy. If it belongs to a multi-image snippet, you can read its file name in the title bar of the Editor window.  
 If, for example, the file name "OOoLilyPond-2.svg" is displayed, this is the 2nd image of your snippet.
@@ -113,7 +113,7 @@ It opens a new dialogue that lets you specify search-and-replace expressions.
 This "Batch" function will not care about which objects are selected in the document.  
 Once you hit the "Start" button, it will **iterate through all OLy objects in the document.**  
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-top-01.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-top-01.png">
 
 In Calc, Impress and Draw, you can choose to search on all spreadsheets/slides/pages instead of the current one only. In Writer, the search always affects the entire document.
 
@@ -133,7 +133,7 @@ Hint: In the _Code_ field, it's also possible to search for comments, e.g.
 
 During batch compilation, ["anchor" and "wrap" settings](https://github.com/OOoLilyPond/OOoLilyPond/wiki/Editor-%28main-window-reference%29#anchor-and-wrap-options) will not be changed. 
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-01.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/batch-right-01.png">
 
 If you activate the **"Create backup" option**, OLy will save a copy of your LibreOffice/OpenOffice document first.  
 This option only is available if the document has already been saved and thus already has a file name. 
@@ -163,7 +163,7 @@ During this process, all other images belonging to the same object will be erase
 
 As of OLy 1.1.1 there is a small window that displays the progress of the current operation. It also contains a button to abort batch processing:
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/abort-dialog-01.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/abort-dialog-01.png">
   
 ## Other graphic file formats
 
@@ -178,5 +178,5 @@ This is a dedicated page for all graphic file formats that can be used with OLy.
 
 In general, vector formats offer better image quality (you can find an explanation here: [File formats - bitmap vs. vector](https://github.com/OOoLilyPond/OOoLilyPond/wiki/File-formats---bitmap-vs.-vector#file-formats---bitmap-vs-vector))
 
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.gif">
-<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.gif">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-png150.png">
+<img src="https://raw.githubusercontent.com/OOoLilyPond/wiki-resources/master/images/OLy02-svg.png">
