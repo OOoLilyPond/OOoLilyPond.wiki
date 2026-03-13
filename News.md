@@ -1,7 +1,7 @@
 # +++ News +++
 
 ---
-> **February 2026**
+> **February 2026** 
 
 ### New release: OLy 1.1.11
 
