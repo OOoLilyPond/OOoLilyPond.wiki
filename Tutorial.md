@@ -47,12 +47,11 @@ If it didn't work, you already got an error message. In that case, you will have
 In the subfolder <code>\bin</code> you will find the executable file <code>lilypond.exe</code>. (For some older LilyPond versions, it might be <code>\usr\bin</code>)  
 If you have installed LilyPond to a different location, enter it here. The "Select" button launches a dialogue that helps you to pick the right file.  
 **Attention:** As of LilyPond 2.23.5, there are no more installers. Instead, you have saved the entire LilyPond folder to a location of your choice. Specify that location here.  
-**Example:** Let's assume, you've downloaded a folder named `lilypond-2.24.0` and placed it inside `C:\Portable`, the correct path reads  
-`C:\Portable\lilypond-2.24.0\bin\lilypond.exe`.
+**Example:** Let's assume, you've downloaded a folder named `lilypond-2.26.0` and placed it inside `C:\Portable`, the correct path reads  
+`C:\Portable\lilypond-2.26.0\bin\lilypond.exe`.
 
 * For **MacOS**, the location should read:  
 `/Applications/LilyPond.app/Contents/Resources/bin/lilypond`  
-(At the moment, OLy is not aware of running on a Mac, so you'll have to enter that location yourself.)
 
 * If you are working with **Linux**, relax and smile. Usually, you simply need to specify <code>lilypond</code> as command, without any path settings.
 
