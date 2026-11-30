@@ -155,13 +155,13 @@ For **Linux**, a simple `lilypond` without path should be sufficient.
 On **MacOS**, you should enter: 
 `/Applications/LilyPond.app/Contents/Resources/bin/lilypond`
 
-On a **Windows** system, you need to specify `lilypond.exe` preceeded by its path (probably  
+On a **Windows** system, you need to specify `lilypond.exe` preceeded by its path (eventually  
 `C:\Program Files (x86)\LilyPond` on 64-bit Windows or  
 `C:\Program Files\LilyPond` on 32-bit Windows systems).  
 From there, proceed to the sub-folder  `\bin`. (For some older LilyPond versions, it might be <code>\usr\bin</code>)  
 **Attention:** As of LilyPond 2.23.5, there are no more installers. Instead, you have saved the entire LilyPond folder to a location of your choice. Specify that location here.  
-**Example:** Let's assume, you've downloaded a folder named `lilypond-2.24.0` and placed it inside `C:\Portable`, the correct path reads  
-`C:\Portable\lilypond-2.24.0\bin\lilypond.exe`.
+**Example:** Let's assume, you've downloaded a folder named `lilypond-2.26.0` and placed it inside `C:\Portable`, the correct path reads  
+`C:\Portable\lilypond-2.26.0\bin\lilypond.exe`.
 
 Every time you close the Config dialogue with the [OK] button, the version of your LilyPond executable is determined and remembered.  
 This version number is displayed here in the Config dialogue above the "Select" button. 
